@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-12-02",
   "trades": [
     {
       "id": 11,
@@ -389,6 +389,7 @@
       "qty": 300,
       "settleCcy": "HKD",
       "settleAmount": 28640.1,
+      "account": "长桥",
       "isInitialization": true,
       "cashImpact": false,
       "evidenceStatus": "inferred_from_existing_cost",
@@ -802,6 +803,24 @@
       "account": "futu",
       "source": "用户确认富途买入股数及港元成交均价；成交额已从富途港元余额扣减，费用及实际交收净额待核对",
       "reason": "左侧买入"
+    },
+    {
+      "id": 59,
+      "date": "2026-12-02",
+      "code": "hk03690",
+      "name": "美团-W",
+      "action": "sell",
+      "price": 64.4,
+      "currency": "HKD",
+      "qty": 300,
+      "settleCcy": "HKD",
+      "settleAmount": 19320,
+      "settlementStatus": "estimated",
+      "cashImpact": false,
+      "account": "长桥",
+      "referenceFxCNYPerHKD": 0.851846,
+      "source": "用户确认卖出及账户；成交额未扣未知费用，已单列长桥待交收回款；富途2026-11-27买入的300股保留",
+      "reason": "右侧未如预期上涨，因此降低仓位"
     }
   ],
   "cashFlows": [
@@ -984,11 +1003,29 @@
       "settlementStatus": "estimated",
       "note": "总成本及回款为人民币；按成交日快照汇率暂估，交收净额与其余费用待核对。",
       "reason": "退出腾讯：对AI资本支出回报及基本面判断改变；待AI收入及利润贡献得到明显验证后再考虑买回。"
+    },
+    {
+      "code": "hk03690",
+      "name": "美团-W",
+      "date": "2026-12-02",
+      "account": "长桥",
+      "currency": "HKD",
+      "qty": 300,
+      "cost": 95.467,
+      "sellPrice": 64.4,
+      "totalCost": 28640.1,
+      "totalRevenue": 19320,
+      "realizedPnL_HKD": -9320.1,
+      "realizedPnL_CNY": -7939.29,
+      "referenceFxCNYPerHKD": 0.851846,
+      "settlementStatus": "estimated",
+      "note": "长桥账户美团清仓，富途仍持有300股、成本66.65港元；沿用长桥原账面成本95.467港元，未扣未知卖出费用；人民币损益按2026-12-02参考汇率暂估。",
+      "reason": "右侧未如预期上涨，因此降低仓位"
     }
   ],
   "realizedPnLSummary": {
-    "mainCNY": -16339.03,
+    "mainCNY": -24278.32,
     "allweatherCNY": 0,
-    "note": "含腾讯待核对交收净额的暂估损益"
+    "note": "含腾讯及长桥美团待核对交收净额的暂估损益；美团按原长桥持仓成本及2026-12-02参考汇率计算，非跨账户平均成本"
   }
 }
