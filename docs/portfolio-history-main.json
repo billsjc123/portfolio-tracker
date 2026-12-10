@@ -21588,7 +21588,7 @@
     },
     {
       "date": "2026-12-04",
-      "dataTime": "2026-12-04T02:48:48.433Z",
+      "dataTime": "2026-12-04T17:35:35.162Z",
       "rates": {
         "USD_CNY": 6.673478,
         "HKD_CNY": 0.851875
@@ -21747,50 +21747,671 @@
       },
       "realizedPnL_CNY": -24278.32,
       "prices": {
-        "sh518880": 7.55,
-        "sh600036": 41.66,
-        "hk00883": 21.34,
-        "hk03690": 64.1,
+        "sh518880": 7.428,
+        "sh600036": 42.18,
+        "hk00883": 21.14,
+        "hk03690": 63.95,
         "hk00506": 3.805,
-        "hk06049": 25.66,
-        "usGOOG": 287.74,
-        "usAMZN": 258.78,
-        "usMSFT": 467.11,
-        "usNVDA": 150.57,
-        "usINTU": 272.51,
-        "usISRG": 419,
-        "usMETA": 627.51,
-        "usSOFI": 13.48,
-        "usNFLX": 59.78,
-        "usRKLB": 60.13,
-        "sz002027": 5.31,
-        "hk00700": 340.8,
-        "usGRAB": 2.83,
-        "usSPGI": 461.07,
-        "usUBER": 65.34
+        "hk06049": 25.28,
+        "usGOOG": 283.48,
+        "usAMZN": 253.34,
+        "usMSFT": 451.01,
+        "usNVDA": 138.56,
+        "usINTU": 281.61,
+        "usISRG": 425.74,
+        "usMETA": 632.27,
+        "usSOFI": 13.06,
+        "usNFLX": 59.13,
+        "usRKLB": 57.91,
+        "sz002027": 5.33,
+        "hk00700": 334.4,
+        "usGRAB": 2.79,
+        "usSPGI": 471.33,
+        "usUBER": 65.25
       },
       "changePct": {
-        "sh518880": 0.68,
-        "sh600036": -0.93,
-        "hk00883": -0.09,
-        "hk03690": -1.31,
+        "sh518880": -0.95,
+        "sh600036": 0.31,
+        "hk00883": -1.03,
+        "hk03690": -1.54,
         "hk00506": -0.52,
-        "hk06049": -0.77,
-        "usGOOG": -0.26,
-        "usAMZN": -1.41,
-        "usMSFT": -1.98,
-        "usNVDA": -0.76,
-        "usINTU": -1.45,
-        "usISRG": -0.35,
-        "usMETA": -2.91,
-        "usSOFI": -2.18,
-        "usNFLX": -0.7,
-        "usRKLB": 2.68,
-        "sz002027": -0.19,
-        "hk00700": -0.29,
-        "usGRAB": -1.05,
-        "usSPGI": -1.48,
-        "usUBER": -1.19
+        "hk06049": -2.24,
+        "usGOOG": -1.48,
+        "usAMZN": -2.1,
+        "usMSFT": -3.45,
+        "usNVDA": -7.98,
+        "usINTU": 3.34,
+        "usISRG": 1.61,
+        "usMETA": 0.76,
+        "usSOFI": -3.15,
+        "usNFLX": -1.1,
+        "usRKLB": -3.69,
+        "sz002027": 0.19,
+        "hk00700": -2.17,
+        "usGRAB": -1.53,
+        "usSPGI": 2.23,
+        "usUBER": -0.14
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "dataTime": "2026-12-07T22:20:41.415Z",
+      "rates": {
+        "USD_CNY": 6.674023,
+        "HKD_CNY": 0.852
+      },
+      "portfolioState": {
+        "holdings": {
+          "cn": [
+            {
+              "code": "sh518880",
+              "name": "黄金ETF华安",
+              "qty": 5000,
+              "cost": 7.8964
+            },
+            {
+              "code": "sh600036",
+              "name": "招商银行",
+              "qty": 900,
+              "cost": 37.152
+            }
+          ],
+          "hk": [
+            {
+              "code": "hk00883",
+              "name": "中国海洋石油",
+              "qty": 1000,
+              "cost": 15.848
+            },
+            {
+              "code": "hk03690",
+              "name": "美团-W",
+              "qty": 300,
+              "cost": 66.65,
+              "account": "futu"
+            },
+            {
+              "code": "hk00506",
+              "name": "中国食品",
+              "qty": 10000,
+              "cost": 3.303,
+              "costCNY": 2.827391121
+            },
+            {
+              "code": "hk06049",
+              "name": "保利物业",
+              "qty": 1200,
+              "cost": 27.911,
+              "costCNY": 23.892011377
+            }
+          ],
+          "us": [
+            {
+              "code": "usGOOG",
+              "name": "谷歌-C",
+              "qty": 20,
+              "cost": 160.03775
+            },
+            {
+              "code": "usAMZN",
+              "name": "亚马逊",
+              "qty": 10,
+              "cost": 261
+            },
+            {
+              "code": "usMSFT",
+              "name": "微软",
+              "qty": 18,
+              "cost": 396.809
+            },
+            {
+              "code": "usNVDA",
+              "name": "英伟达",
+              "qty": 41,
+              "cost": 153.731
+            },
+            {
+              "code": "usINTU",
+              "name": "财捷",
+              "qty": 17,
+              "cost": 359.801
+            },
+            {
+              "code": "usISRG",
+              "name": "直觉外科",
+              "qty": 8,
+              "cost": 354
+            },
+            {
+              "code": "usMETA",
+              "name": "Meta",
+              "qty": 8,
+              "cost": 578.6515
+            },
+            {
+              "code": "usSOFI",
+              "name": "SoFi Tech",
+              "qty": 120,
+              "cost": 17.263
+            },
+            {
+              "code": "usNFLX",
+              "name": "奈飞",
+              "qty": 15,
+              "cost": 77.53
+            },
+            {
+              "code": "usRKLB",
+              "name": "Rocket Lab",
+              "qty": 25,
+              "cost": 83.919
+            }
+          ]
+        },
+        "cash": {
+          "usd": 1519.48,
+          "hkd": 5496.74,
+          "rmb": 80287.84
+        },
+        "pendingSettlements": [
+          {
+            "id": "meituan-longbridge-sale-20261202",
+            "date": "2026-12-02",
+            "account": "长桥",
+            "currency": "HKD",
+            "amount": 19320,
+            "status": "pending",
+            "note": "美团300股×64.4港元；成交额未扣未知费用，交收净额待核对；长桥回款未假设转入富途"
+          },
+          {
+            "id": "tencent-sale-1",
+            "date": "2026-11-12",
+            "account": "港股通",
+            "currency": "CNY",
+            "amount": 34320.41,
+            "status": "pending",
+            "note": "港股通按成交日快照汇率暂估，费用及人民币交收净额待核对"
+          },
+          {
+            "id": "tencent-sale-2",
+            "date": "2026-11-19",
+            "account": "港股通",
+            "currency": "CNY",
+            "amount": 30217.67,
+            "status": "pending",
+            "note": "港股通按成交日快照汇率暂估，费用及人民币交收净额待核对"
+          },
+          {
+            "id": "tencent-sale-3",
+            "date": "2026-11-19",
+            "account": "长桥",
+            "currency": "HKD",
+            "amount": 28215.53,
+            "status": "pending",
+            "note": "仅扣截图佣金HKD8.47，其他费用待核对；未假设转入富途货基"
+          }
+        ]
+      },
+      "realizedPnL_CNY": -24278.32,
+      "prices": {
+        "sh518880": 7.663,
+        "sh600036": 42.44,
+        "hk00883": 21.3,
+        "hk03690": 66.05,
+        "hk00506": 3.915,
+        "hk06049": 25.6,
+        "usGOOG": 283.98,
+        "usAMZN": 255.26,
+        "usMSFT": 458.57,
+        "usNVDA": 130.87,
+        "usINTU": 273.77,
+        "usISRG": 419.33,
+        "usMETA": 650.6,
+        "usSOFI": 12.69,
+        "usNFLX": 58.98,
+        "usRKLB": 54.49,
+        "sz002027": 5.56,
+        "hk00700": 339.2,
+        "usGRAB": 2.78,
+        "usSPGI": 475.33,
+        "usUBER": 63.86
+      },
+      "changePct": {
+        "sh518880": 3.16,
+        "sh600036": 0.62,
+        "hk00883": 0.76,
+        "hk03690": 3.28,
+        "hk00506": 2.89,
+        "hk06049": 1.27,
+        "usGOOG": 0.87,
+        "usAMZN": 0.29,
+        "usMSFT": 1.9,
+        "usNVDA": -5.72,
+        "usINTU": -1.04,
+        "usISRG": -0.55,
+        "usMETA": 3.98,
+        "usSOFI": -1.93,
+        "usNFLX": 1.72,
+        "usRKLB": -2.57,
+        "sz002027": 4.32,
+        "hk00700": 1.44,
+        "usGRAB": -0.36,
+        "usSPGI": 1.32,
+        "usUBER": -1.08
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "dataTime": "2026-12-08T21:02:12.289Z",
+      "rates": {
+        "USD_CNY": 6.679703,
+        "HKD_CNY": 0.852523
+      },
+      "portfolioState": {
+        "holdings": {
+          "cn": [
+            {
+              "code": "sh518880",
+              "name": "黄金ETF华安",
+              "qty": 5000,
+              "cost": 7.8964
+            },
+            {
+              "code": "sh600036",
+              "name": "招商银行",
+              "qty": 900,
+              "cost": 37.152
+            }
+          ],
+          "hk": [
+            {
+              "code": "hk00883",
+              "name": "中国海洋石油",
+              "qty": 1000,
+              "cost": 15.848
+            },
+            {
+              "code": "hk03690",
+              "name": "美团-W",
+              "qty": 300,
+              "cost": 66.65,
+              "account": "futu"
+            },
+            {
+              "code": "hk00506",
+              "name": "中国食品",
+              "qty": 10000,
+              "cost": 3.303,
+              "costCNY": 2.827391121
+            },
+            {
+              "code": "hk06049",
+              "name": "保利物业",
+              "qty": 1200,
+              "cost": 27.911,
+              "costCNY": 23.892011377
+            }
+          ],
+          "us": [
+            {
+              "code": "usGOOG",
+              "name": "谷歌-C",
+              "qty": 20,
+              "cost": 160.03775
+            },
+            {
+              "code": "usAMZN",
+              "name": "亚马逊",
+              "qty": 10,
+              "cost": 261
+            },
+            {
+              "code": "usMSFT",
+              "name": "微软",
+              "qty": 18,
+              "cost": 396.809
+            },
+            {
+              "code": "usNVDA",
+              "name": "英伟达",
+              "qty": 41,
+              "cost": 153.731
+            },
+            {
+              "code": "usINTU",
+              "name": "财捷",
+              "qty": 17,
+              "cost": 359.801
+            },
+            {
+              "code": "usISRG",
+              "name": "直觉外科",
+              "qty": 8,
+              "cost": 354
+            },
+            {
+              "code": "usMETA",
+              "name": "Meta",
+              "qty": 8,
+              "cost": 578.6515
+            },
+            {
+              "code": "usSOFI",
+              "name": "SoFi Tech",
+              "qty": 120,
+              "cost": 17.263
+            },
+            {
+              "code": "usNFLX",
+              "name": "奈飞",
+              "qty": 15,
+              "cost": 77.53
+            },
+            {
+              "code": "usRKLB",
+              "name": "Rocket Lab",
+              "qty": 25,
+              "cost": 83.919
+            }
+          ]
+        },
+        "cash": {
+          "usd": 1519.48,
+          "hkd": 5496.74,
+          "rmb": 80287.84
+        },
+        "pendingSettlements": [
+          {
+            "id": "meituan-longbridge-sale-20261202",
+            "date": "2026-12-02",
+            "account": "长桥",
+            "currency": "HKD",
+            "amount": 19320,
+            "status": "pending",
+            "note": "美团300股×64.4港元；成交额未扣未知费用，交收净额待核对；长桥回款未假设转入富途"
+          },
+          {
+            "id": "tencent-sale-1",
+            "date": "2026-11-12",
+            "account": "港股通",
+            "currency": "CNY",
+            "amount": 34320.41,
+            "status": "pending",
+            "note": "港股通按成交日快照汇率暂估，费用及人民币交收净额待核对"
+          },
+          {
+            "id": "tencent-sale-2",
+            "date": "2026-11-19",
+            "account": "港股通",
+            "currency": "CNY",
+            "amount": 30217.67,
+            "status": "pending",
+            "note": "港股通按成交日快照汇率暂估，费用及人民币交收净额待核对"
+          },
+          {
+            "id": "tencent-sale-3",
+            "date": "2026-11-19",
+            "account": "长桥",
+            "currency": "HKD",
+            "amount": 28215.53,
+            "status": "pending",
+            "note": "仅扣截图佣金HKD8.47，其他费用待核对；未假设转入富途货基"
+          }
+        ]
+      },
+      "realizedPnL_CNY": -24278.32,
+      "prices": {
+        "sh518880": 7.72,
+        "sh600036": 42.27,
+        "hk00883": 21.34,
+        "hk03690": 67.8,
+        "hk00506": 3.795,
+        "hk06049": 26.3,
+        "usGOOG": 280.06,
+        "usAMZN": 259.43,
+        "usMSFT": 476.88,
+        "usNVDA": 129.86,
+        "usINTU": 283,
+        "usISRG": 423.17,
+        "usMETA": 660.62,
+        "usSOFI": 13.08,
+        "usNFLX": 59.46,
+        "usRKLB": 57.14,
+        "sz002027": 5.46,
+        "hk00700": 349.4,
+        "usGRAB": 2.79,
+        "usSPGI": 478.53,
+        "usUBER": 62.39
+      },
+      "changePct": {
+        "sh518880": 0.74,
+        "sh600036": -0.4,
+        "hk00883": 0.19,
+        "hk03690": 2.65,
+        "hk00506": -3.07,
+        "hk06049": 2.73,
+        "usGOOG": -1.38,
+        "usAMZN": 1.63,
+        "usMSFT": 3.99,
+        "usNVDA": -0.77,
+        "usINTU": 3.37,
+        "usISRG": 0.92,
+        "usMETA": 1.54,
+        "usSOFI": 3.07,
+        "usNFLX": 0.81,
+        "usRKLB": 4.86,
+        "sz002027": -1.8,
+        "hk00700": 3.01,
+        "usGRAB": 0.36,
+        "usSPGI": 0.67,
+        "usUBER": -2.31
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "dataTime": "2026-12-09T23:48:11.048Z",
+      "rates": {
+        "USD_CNY": 6.684937,
+        "HKD_CNY": 0.85359
+      },
+      "portfolioState": {
+        "holdings": {
+          "cn": [
+            {
+              "code": "sh518880",
+              "name": "黄金ETF华安",
+              "qty": 5000,
+              "cost": 7.8964
+            },
+            {
+              "code": "sh600036",
+              "name": "招商银行",
+              "qty": 900,
+              "cost": 37.152
+            }
+          ],
+          "hk": [
+            {
+              "code": "hk00883",
+              "name": "中国海洋石油",
+              "qty": 1000,
+              "cost": 15.848
+            },
+            {
+              "code": "hk03690",
+              "name": "美团-W",
+              "qty": 300,
+              "cost": 66.65,
+              "account": "futu"
+            },
+            {
+              "code": "hk00506",
+              "name": "中国食品",
+              "qty": 10000,
+              "cost": 3.303,
+              "costCNY": 2.827391121
+            },
+            {
+              "code": "hk06049",
+              "name": "保利物业",
+              "qty": 1200,
+              "cost": 27.911,
+              "costCNY": 23.892011377
+            }
+          ],
+          "us": [
+            {
+              "code": "usGOOG",
+              "name": "谷歌-C",
+              "qty": 20,
+              "cost": 160.03775
+            },
+            {
+              "code": "usAMZN",
+              "name": "亚马逊",
+              "qty": 10,
+              "cost": 261
+            },
+            {
+              "code": "usMSFT",
+              "name": "微软",
+              "qty": 18,
+              "cost": 396.809
+            },
+            {
+              "code": "usNVDA",
+              "name": "英伟达",
+              "qty": 41,
+              "cost": 153.731
+            },
+            {
+              "code": "usINTU",
+              "name": "财捷",
+              "qty": 17,
+              "cost": 359.801
+            },
+            {
+              "code": "usISRG",
+              "name": "直觉外科",
+              "qty": 8,
+              "cost": 354
+            },
+            {
+              "code": "usMETA",
+              "name": "Meta",
+              "qty": 8,
+              "cost": 578.6515
+            },
+            {
+              "code": "usSOFI",
+              "name": "SoFi Tech",
+              "qty": 120,
+              "cost": 17.263
+            },
+            {
+              "code": "usNFLX",
+              "name": "奈飞",
+              "qty": 15,
+              "cost": 77.53
+            },
+            {
+              "code": "usRKLB",
+              "name": "Rocket Lab",
+              "qty": 25,
+              "cost": 83.919
+            }
+          ]
+        },
+        "cash": {
+          "usd": 1519.48,
+          "hkd": 5496.74,
+          "rmb": 80287.84
+        },
+        "pendingSettlements": [
+          {
+            "id": "meituan-longbridge-sale-20261202",
+            "date": "2026-12-02",
+            "account": "长桥",
+            "currency": "HKD",
+            "amount": 19320,
+            "status": "pending",
+            "note": "美团300股×64.4港元；成交额未扣未知费用，交收净额待核对；长桥回款未假设转入富途"
+          },
+          {
+            "id": "tencent-sale-1",
+            "date": "2026-11-12",
+            "account": "港股通",
+            "currency": "CNY",
+            "amount": 34320.41,
+            "status": "pending",
+            "note": "港股通按成交日快照汇率暂估，费用及人民币交收净额待核对"
+          },
+          {
+            "id": "tencent-sale-2",
+            "date": "2026-11-19",
+            "account": "港股通",
+            "currency": "CNY",
+            "amount": 30217.67,
+            "status": "pending",
+            "note": "港股通按成交日快照汇率暂估，费用及人民币交收净额待核对"
+          },
+          {
+            "id": "tencent-sale-3",
+            "date": "2026-11-19",
+            "account": "长桥",
+            "currency": "HKD",
+            "amount": 28215.53,
+            "status": "pending",
+            "note": "仅扣截图佣金HKD8.47，其他费用待核对；未假设转入富途货基"
+          }
+        ]
+      },
+      "realizedPnL_CNY": -24278.32,
+      "prices": {
+        "sh518880": 7.655,
+        "sh600036": 42.56,
+        "hk00883": 21.52,
+        "hk03690": 67.2,
+        "hk00506": 3.74,
+        "hk06049": 25.92,
+        "usGOOG": 278.59,
+        "usAMZN": 257.55,
+        "usMSFT": 457.89,
+        "usNVDA": 132.82,
+        "usINTU": 284.44,
+        "usISRG": 412.63,
+        "usMETA": 651.17,
+        "usSOFI": 13.33,
+        "usNFLX": 59.94,
+        "usRKLB": 58.06,
+        "sz002027": 5.5,
+        "hk00700": 347.6,
+        "usGRAB": 2.79,
+        "usSPGI": 474.97,
+        "usUBER": 61.57
+      },
+      "changePct": {
+        "sh518880": -0.84,
+        "sh600036": 0.69,
+        "hk00883": 0.84,
+        "hk03690": -0.88,
+        "hk00506": -1.45,
+        "hk06049": -1.44,
+        "usGOOG": -0.52,
+        "usAMZN": -0.72,
+        "usMSFT": -3.98,
+        "usNVDA": 2.28,
+        "usINTU": 0.51,
+        "usISRG": -2.49,
+        "usMETA": -1.43,
+        "usSOFI": 1.91,
+        "usNFLX": 0.81,
+        "usRKLB": 1.61,
+        "sz002027": 0.73,
+        "hk00700": -0.52,
+        "usGRAB": 0,
+        "usSPGI": -0.76,
+        "usUBER": -1.3
       }
     },
     {
