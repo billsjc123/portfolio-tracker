@@ -22416,7 +22416,7 @@
     },
     {
       "date": "2026-12-10",
-      "dataTime": "2026-12-10T16:00:55.300Z",
+      "dataTime": "2026-12-10T16:34:20.954Z",
       "rates": {
         "USD_CNY": 6.68555,
         "HKD_CNY": 0.854017
@@ -22614,22 +22614,6 @@
               ]
             },
             {
-              "code": "usSOFI",
-              "name": "SoFi Tech",
-              "qty": 120,
-              "cost": 17.263,
-              "costAsOf": "2026-12-10",
-              "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
-              "accountPositions": [
-                {
-                  "account": "longbridge",
-                  "qty": 120,
-                  "cost": 17.263
-                }
-              ],
-              "account": "longbridge"
-            },
-            {
               "code": "usNFLX",
               "name": "奈飞",
               "qty": 30,
@@ -22664,13 +22648,13 @@
           ]
         },
         "cash": {
-          "usd": 422.54,
+          "usd": 1960.94,
           "hkd": 57844.06,
           "rmb": 135616.59
         },
         "pendingSettlements": []
       },
-      "realizedPnL_CNY": -29056.65,
+      "realizedPnL_CNY": -32621.12,
       "prices": {
         "sh518880": 7.709,
         "sh600036": 42.47,
@@ -22678,22 +22662,22 @@
         "hk03690": 67.75,
         "hk00506": 3.82,
         "hk06049": 26.34,
-        "usGOOG": 270.89,
-        "usAMZN": 252.38,
-        "usMSFT": 451.43,
-        "usNVDA": 127.15,
-        "usINTU": 275.5,
-        "usISRG": 398.68,
-        "usMETA": 652.49,
-        "usSOFI": 12.85,
-        "usNFLX": 59.98,
-        "usTSM": 327.66,
+        "usGOOG": 271.23,
+        "usAMZN": 252.23,
+        "usMSFT": 450.54,
+        "usNVDA": 127.52,
+        "usINTU": 274.75,
+        "usISRG": 398.02,
+        "usMETA": 652.75,
+        "usNFLX": 59.87,
+        "usTSM": 328.74,
         "sz002027": 5.6,
         "hk00700": 349.4,
-        "usGRAB": 2.74,
-        "usRKLB": 57.38,
-        "usSPGI": 463.2,
-        "usUBER": 61.13
+        "usGRAB": 2.73,
+        "usRKLB": 57.37,
+        "usSOFI": 12.84,
+        "usSPGI": 464.51,
+        "usUBER": 61.2
       },
       "changePct": {
         "sh518880": 0.71,
@@ -22702,25 +22686,25 @@
         "hk03690": 0.82,
         "hk00506": 2.14,
         "hk06049": 1.62,
-        "usGOOG": -2.77,
-        "usAMZN": -2.01,
-        "usMSFT": -1.41,
-        "usNVDA": -4.27,
-        "usINTU": -3.14,
-        "usISRG": -3.38,
-        "usMETA": 0.2,
-        "usSOFI": -3.64,
-        "usNFLX": 0.06,
-        "usTSM": -3.74,
+        "usGOOG": -2.64,
+        "usAMZN": -2.07,
+        "usMSFT": -1.61,
+        "usNVDA": -3.99,
+        "usINTU": -3.41,
+        "usISRG": -3.54,
+        "usMETA": 0.24,
+        "usNFLX": -0.13,
+        "usTSM": -3.42,
         "sz002027": 1.82,
         "hk00700": 0.52,
-        "usGRAB": -1.67,
-        "usRKLB": -1.17,
-        "usSPGI": -2.48,
-        "usUBER": -0.71
+        "usGRAB": -2.03,
+        "usRKLB": -1.19,
+        "usSOFI": -3.71,
+        "usSPGI": -2.2,
+        "usUBER": -0.6
       }
     }
   ],
-  "lastUpdated": "2026-12-10T16:00:55.313Z",
+  "lastUpdated": "2026-12-10T16:34:20.967Z",
   "schemaVersion": 2
 }

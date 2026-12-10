@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "trades": [
     {
       "id": 11,
@@ -916,6 +916,25 @@
       "account": "futu",
       "source": "用户2026-12-10提供的富途订单历史截图；以美东成交日记录；未提供手续费，交收金额暂按成交额；资金已由12月10日余额截图覆盖，不再逐笔重复扣减",
       "cashReconciledAsOf": "2026-12-10"
+    },
+    {
+      "id": 65,
+      "date": "2026-12-10",
+      "dateAsiaShanghai": "2026-12-11",
+      "code": "usSOFI",
+      "name": "SoFi Tech",
+      "action": "sell",
+      "price": 12.82,
+      "currency": "USD",
+      "qty": 120,
+      "settleCcy": "USD",
+      "settleAmount": 1538.4,
+      "settlementStatus": "estimated",
+      "cashImpact": true,
+      "cashReconciliationStatus": "estimated_after_trade",
+      "account": "longbridge",
+      "source": "用户确认全部卖出120股、成交价及理由；账户来自最近持仓截图；成交日按美东12月10日记录，未知费用待补",
+      "reason": "超过25%的最大亏损上限，准备筹集现金投入优质低估资产"
     }
   ],
   "cashFlows": [
@@ -1135,11 +1154,31 @@
       "settlementStatus": "estimated",
       "note": "沿用原账面成本，未扣未知费用；人民币损益按补录日12月10日参考汇率暂估，并非成交日汇率；回款待与美元实际余额一并对账。",
       "reason": "已超过25%的最大止损线，执行清仓止损"
+    },
+    {
+      "code": "usSOFI",
+      "name": "SoFi Tech",
+      "date": "2026-12-10",
+      "dateAsiaShanghai": "2026-12-11",
+      "account": "longbridge",
+      "currency": "USD",
+      "qty": 120,
+      "cost": 17.263,
+      "sellPrice": 12.82,
+      "totalCost": 2071.56,
+      "totalRevenue": 1538.4,
+      "realizedPnL_USD": -533.16,
+      "realizedPnL_CNY": -3564.47,
+      "referenceFxCNYPerUSD": 6.68555,
+      "referenceFxDate": "2026-12-10",
+      "settlementStatus": "estimated",
+      "note": "成本来自用户长桥持仓截图；未扣未知卖出费用，人民币损益按12月10日参考汇率暂估；回款已纳入长桥美元资金，不重复计入。",
+      "reason": "超过25%的最大亏损上限，准备筹集现金投入优质低估资产"
     }
   ],
   "realizedPnLSummary": {
-    "mainCNY": -29056.65,
+    "mainCNY": -32621.12,
     "allweatherCNY": 0,
-    "note": "含腾讯及长桥美团待核对交收净额的暂估损益；美团按原长桥持仓成本及2026-12-02参考汇率计算，非跨账户平均成本；含RKLB未扣费用及按补录日汇率暂估的止损损益"
+    "note": "含腾讯及长桥美团待核对交收净额的暂估损益；美团按原长桥持仓成本及2026-12-02参考汇率计算，非跨账户平均成本；含RKLB未扣费用及按补录日汇率暂估的止损损益；含SOFI未扣未知费用的暂估平仓损益"
   }
 }

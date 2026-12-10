@@ -1,6 +1,6 @@
 {
   "name": "Bill 持仓组合",
-  "lastUpdated": "2026-12-10T16:00:54.353Z",
+  "lastUpdated": "2026-12-10T16:34:19.905Z",
   "holdings": {
     "cn": [
       {
@@ -191,22 +191,6 @@
             "cost": 546.975
           }
         ]
-      },
-      {
-        "code": "usSOFI",
-        "name": "SoFi Tech",
-        "qty": 120,
-        "cost": 17.263,
-        "costAsOf": "2026-12-10",
-        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
-        "accountPositions": [
-          {
-            "account": "longbridge",
-            "qty": 120,
-            "cost": 17.263
-          }
-        ],
-        "account": "longbridge"
       },
       {
         "code": "usNFLX",
@@ -452,16 +436,16 @@
   "cashManagement": {
     "asOf": "2026-12-10",
     "usdAsOf": "2026-12-10",
-    "usd": "富途美元货基352.99＋长桥美元资金69.55（含在途股息14.70）",
+    "usd": "富途美元货基352.99＋长桥美元资金暂估1607.95（含SOFI待交收回款1538.40，费用待核对）",
     "hkd": "富途港元货基38556.76＋长桥港元资金19287.30",
     "rmb": "境内券商：沪市1天期逆回购本金135000元（12月11日到期）＋可用资金616.59元；逆回购非即时可提现现金，显示收益13.19元尚未另计",
     "futuUninvestedCash": 0,
     "longbridgeCash": 19287.3,
     "policy": "新增交易集中于富途；长桥只卖不买；券商资金非紧急一般不出金",
     "source": "用户2026-12-10 23:56长桥现金页、富途基金页及23:59境内券商持仓与资金截图；所有余额按快照替换旧值。富途截图仅显示货基，未另估证券现金。",
-    "reconciliationNote": "外币与境内资金均按2026-12-10截图校准，账户明细只汇总一次。逆回购135000元已包含在人民币135616.59元中，不另加；收益13.19元尚未计入。长桥余额通19716.68不额外叠加，美元在途股息14.70已含于69.55。旧腾讯及美团回款已由各账户余额快照覆盖，不再额外计入；这不确认各笔费用或转账路径。历史入金、换汇流水仍不完整，本次余额校准不作投资收益。",
+    "reconciliationNote": "外币与境内资金均按2026-12-10截图校准，账户明细只汇总一次。逆回购135000元已包含在人民币135616.59元中，不另加；收益13.19元尚未计入。长桥余额通19716.68不额外叠加，美元在途股息14.70已含于69.55。旧腾讯及美团回款已由各账户余额快照覆盖，不再额外计入；这不确认各笔费用或转账路径。历史入金、换汇流水仍不完整，本次余额校准不作投资收益。 北京时间12月11日（美东12月10日）长桥清仓SOFI120股×12.82美元，回款1538.40美元在长桥美元资金中仅计一次，不再单列额外回款资产；费用及交收净额待核对。",
     "usdReconciliation": {
-      "status": "reconciled_by_balance",
+      "status": "estimated_after_trade",
       "asOf": "2026-12-10",
       "previousRecordedBalanceUSD": 1519.48,
       "confirmedFutuFundUSD": 352.99,
@@ -474,10 +458,13 @@
         63,
         64
       ],
-      "note": "已按截图当前资金余额对账；相关历史成交不再次扣减。缺失历史入金及换汇流水仍未补齐，本次余额差额不记为投资收益，也不臆造入金。"
+      "note": "已按截图当前资金余额对账；相关历史成交不再次扣减。缺失历史入金及换汇流水仍未补齐，本次余额差额不记为投资收益，也不臆造入金。 北京时间12月11日按用户确认SOFI清仓补记1538.40美元待交收成交额，未扣未知费用；余额快照基准保留，暂估资金不等于已交收可提现资金。",
+      "updatedAt": "2026-12-10T16:34:19.905Z",
+      "afterTradeAggregateUSD": 1960.94,
+      "afterTradeId": 65
     },
     "hkdAsOf": "2026-12-10",
-    "longbridgeCashUSD": 69.55,
+    "longbridgeCashUSD": 1607.95,
     "accountBalances": [
       {
         "account": "futu",
@@ -506,10 +493,15 @@
         "account": "longbridge",
         "name": "长桥美元资金（含在途股息）",
         "currency": "USD",
-        "amount": 69.55,
+        "amount": 1607.95,
         "availableAmount": 54.85,
         "dividendsInTransit": 14.7,
-        "kind": "cashManagement"
+        "kind": "cashManagement",
+        "balanceSnapshotAmount": 69.55,
+        "unsettledSaleProceeds": 1538.4,
+        "settlementStatus": "estimated_after_trade",
+        "asOf": "2026-12-11",
+        "note": "现金截图69.55美元基础上增加SOFI卖出成交额1538.40美元；待交收且未扣未知费用，availableAmount仍为上次截图值，不代表当前可提现金额。"
       },
       {
         "account": "main-cn",
@@ -594,14 +586,14 @@
     }
   },
   "cash": {
-    "usd": 422.54,
+    "usd": 1960.94,
     "hkd": 57844.06,
     "rmb": 135616.59
   },
   "pendingSettlements": [],
   "usHoldingsReconciliation": {
     "asOf": "2026-12-10",
-    "status": "confirmed",
+    "status": "updated_after_confirmed_trade",
     "source": "用户确认当前全部美股持仓，长桥截图23:53、富途截图23:52（北京时间）",
     "note": "账户持仓仅作为合并持仓的明细，不重复计入资产；成本按券商显示值校准，差异原因未确认。现金余额另行核对，不从账户总资产或日内市值倒推。",
     "accountLabels": {
@@ -644,7 +636,16 @@
         "confirmedQty": 8,
         "confirmedCost": 577.864
       }
-    ]
+    ],
+    "latestConfirmedTrade": {
+      "id": 65,
+      "code": "usSOFI",
+      "action": "sell",
+      "qty": 120,
+      "date": "2026-12-10",
+      "dateAsiaShanghai": "2026-12-11",
+      "reason": "超过25%的最大亏损上限，准备筹集现金投入优质低估资产"
+    }
   },
   "domesticHoldingsReconciliation": {
     "asOf": "2026-12-10",
