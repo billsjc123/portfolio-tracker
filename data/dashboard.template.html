@@ -1135,10 +1135,10 @@ function drawYieldChart(){
 function renderCashManagementNote(){
     var cm=CONFIG.cashManagement;
     if(!cm)return '';
-    return '<details class="section-note"><summary>券商备用金与余额口径</summary>'
-        +'<p>货基余额确认日：'+escapeHtml(cm.asOf)+(cm.usdAsOf?'；其中美元余额确认日：'+escapeHtml(cm.usdAsOf):'')+'；富途未申购现金：'+fmt(cm.futuUninvestedCash,2)+'；长桥现金：'+fmt(cm.longbridgeCash,2)+'。</p>'
+    return (cm.usdReconciliation&&cm.usdReconciliation.status==='pending'?'<p class="section-note">美元余额待对账：已补录持仓，美元货基及现金仍沿用旧值；总资产及收益率暂估。</p>':'')+'<details class="section-note"><summary>券商备用金与余额口径</summary>'
+        +'<p>外币余额确认日：'+escapeHtml(cm.asOf)+(cm.usdAsOf?'；其中美元余额确认日：'+escapeHtml(cm.usdAsOf):'')+'；富途未申购现金旧记录：'+fmt(cm.futuUninvestedCash,2)+'；长桥港元资金：HK$'+fmt(cm.longbridgeCash,2)+'；长桥美元资金：US$'+fmt(cm.longbridgeCashUSD||0,2)+'。</p>'
         +'<p>'+escapeHtml(cm.rmb)+'；'+escapeHtml(cm.policy)+'。</p>'
-        +'<p>'+escapeHtml(cm.source)+'。货基余额已替换旧外币现金，不重复计入，不自动计息。</p>'
+        +'<p>'+escapeHtml(cm.source)+'。截图余额已替换旧外币现金，不重复计入，不自动计息。</p>'
         +(cm.reconciliationNote?'<p>'+escapeHtml(cm.reconciliationNote)+'</p>':'')+'</details>';
 }
 
@@ -1245,7 +1245,11 @@ function renderMain(d){
     document.getElementById('m-usDayChange').innerHTML='&#x1F4C8; 今日涨跌 '+sgn(d.markets.us.dayPnlCNY,2)+' <span style="font-size:13px">('+sgn(d.markets.us.dayPnlPctCNY,2)+'%)</span>';
     document.getElementById('m-usDayChange').className='card-sub-day '+clr(d.markets.us.dayPnlCNY);
     document.getElementById('m-cashTotal').textContent='¥'+fmt(d.cashCNY,2);
-    document.getElementById('m-cashDetail').textContent='美元货基 $'+fmt(d.cash.usd,2)+' · 港元货基 HK$'+fmt(d.cash.hkd,2)+' · 人民币券商备用金 ¥'+fmt(d.cash.rmb,2)+(d.pendingCNY?'；另有待核对回款约 ¥'+fmt(d.pendingCNY,2)+'，已计入总资产':'');
+    if(CONFIG.cashManagement&&CONFIG.cashManagement.usdReconciliation&&CONFIG.cashManagement.usdReconciliation.status==='pending'){
+        document.getElementById('m-cashDetail').textContent='美元余额待对账，暂沿用 $'+fmt(d.cash.usd,2)+'；总资产及收益率暂估。港元余额 HK$'+fmt(d.cash.hkd,2)+' · 人民币券商备用金 ¥'+fmt(d.cash.rmb,2);
+        return;
+    }
+    document.getElementById('m-cashDetail').textContent='美元资金/货基 $'+fmt(d.cash.usd,2)+' · 港元资金/货基 HK$'+fmt(d.cash.hkd,2)+' · 人民币券商备用金 ¥'+fmt(d.cash.rmb,2)+(d.pendingCNY?'；另有待核对回款约 ¥'+fmt(d.pendingCNY,2)+'，已计入总资产':'');
 }
 
 // ==================== 全天候渲染 ====================

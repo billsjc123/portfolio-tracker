@@ -1,19 +1,25 @@
 {
   "name": "Bill 持仓组合",
-  "lastUpdated": "2026-12-02T02:18:53.069Z",
+  "lastUpdated": "2026-12-10T16:00:54.353Z",
   "holdings": {
     "cn": [
       {
         "code": "sh518880",
         "name": "黄金ETF华安",
         "qty": 5000,
-        "cost": 7.8964
+        "cost": 7.897,
+        "account": "main-cn",
+        "costAsOf": "2026-12-10",
+        "costSource": "用户2026-12-10 23:59境内券商持仓截图，采用券商显示精度；无新增成交"
       },
       {
         "code": "sh600036",
         "name": "招商银行",
         "qty": 900,
-        "cost": 37.152
+        "cost": 37.152,
+        "account": "main-cn",
+        "costAsOf": "2026-12-10",
+        "costSource": "用户2026-12-10 23:59境内券商持仓截图，采用券商显示精度；无新增成交"
       }
     ],
     "hk": [
@@ -34,15 +40,23 @@
         "code": "hk00506",
         "name": "中国食品",
         "qty": 10000,
-        "cost": 3.303,
-        "costCNY": 2.827391121
+        "cost": 3.287,
+        "costCNY": 2.827391121,
+        "account": "main-cn",
+        "costAsOf": "2026-12-10",
+        "costSource": "用户2026-12-10 23:59境内券商持仓截图，采用券商显示精度；无新增成交",
+        "costCNYReconciliationStatus": "pending_broker_statement"
       },
       {
         "code": "hk06049",
         "name": "保利物业",
         "qty": 1200,
-        "cost": 27.911,
-        "costCNY": 23.892011377
+        "cost": 27.78,
+        "costCNY": 23.892011377,
+        "account": "main-cn",
+        "costAsOf": "2026-12-10",
+        "costSource": "用户2026-12-10 23:59境内券商持仓截图，采用券商显示精度；无新增成交",
+        "costCNYReconciliationStatus": "pending_broker_statement"
       }
     ],
     "us": [
@@ -50,61 +64,181 @@
         "code": "usGOOG",
         "name": "谷歌-C",
         "qty": 20,
-        "cost": 160.03775
+        "cost": 159.75075,
+        "costAsOf": "2026-12-10",
+        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "accountPositions": [
+          {
+            "account": "longbridge",
+            "qty": 17,
+            "cost": 138.105
+          },
+          {
+            "account": "futu",
+            "qty": 3,
+            "cost": 282.41
+          }
+        ]
       },
       {
         "code": "usAMZN",
         "name": "亚马逊",
         "qty": 10,
-        "cost": 261
+        "cost": 261,
+        "costAsOf": "2026-12-10",
+        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "accountPositions": [
+          {
+            "account": "futu",
+            "qty": 10,
+            "cost": 261
+          }
+        ],
+        "account": "futu"
       },
       {
         "code": "usMSFT",
         "name": "微软",
         "qty": 18,
-        "cost": 396.809
+        "cost": 395.0825,
+        "costAsOf": "2026-12-10",
+        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "accountPositions": [
+          {
+            "account": "longbridge",
+            "qty": 15,
+            "cost": 400.005
+          },
+          {
+            "account": "futu",
+            "qty": 3,
+            "cost": 370.47
+          }
+        ]
       },
       {
         "code": "usNVDA",
         "name": "英伟达",
-        "qty": 41,
-        "cost": 153.731
+        "qty": 44,
+        "cost": 155.86343182,
+        "costAsOf": "2026-12-10",
+        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "accountPositions": [
+          {
+            "account": "longbridge",
+            "qty": 19,
+            "cost": 159.289
+          },
+          {
+            "account": "futu",
+            "qty": 25,
+            "cost": 153.26
+          }
+        ]
       },
       {
         "code": "usINTU",
         "name": "财捷",
         "qty": 17,
-        "cost": 359.801
+        "cost": 358.42152941,
+        "costAsOf": "2026-12-10",
+        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "accountPositions": [
+          {
+            "account": "longbridge",
+            "qty": 14,
+            "cost": 378.134
+          },
+          {
+            "account": "futu",
+            "qty": 3,
+            "cost": 266.43
+          }
+        ]
       },
       {
         "code": "usISRG",
         "name": "直觉外科",
         "qty": 8,
-        "cost": 354
+        "cost": 354,
+        "costAsOf": "2026-12-10",
+        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "accountPositions": [
+          {
+            "account": "futu",
+            "qty": 8,
+            "cost": 354
+          }
+        ],
+        "account": "futu"
       },
       {
         "code": "usMETA",
         "name": "Meta",
         "qty": 8,
-        "cost": 578.6515
+        "cost": 577.864,
+        "costAsOf": "2026-12-10",
+        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "accountPositions": [
+          {
+            "account": "longbridge",
+            "qty": 4,
+            "cost": 608.753
+          },
+          {
+            "account": "futu",
+            "qty": 4,
+            "cost": 546.975
+          }
+        ]
       },
       {
         "code": "usSOFI",
         "name": "SoFi Tech",
         "qty": 120,
-        "cost": 17.263
+        "cost": 17.263,
+        "costAsOf": "2026-12-10",
+        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "accountPositions": [
+          {
+            "account": "longbridge",
+            "qty": 120,
+            "cost": 17.263
+          }
+        ],
+        "account": "longbridge"
       },
       {
         "code": "usNFLX",
         "name": "奈飞",
-        "qty": 15,
-        "cost": 77.53
+        "qty": 30,
+        "cost": 70.88,
+        "costAsOf": "2026-12-10",
+        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "accountPositions": [
+          {
+            "account": "futu",
+            "qty": 30,
+            "cost": 70.88
+          }
+        ],
+        "account": "futu"
       },
       {
-        "code": "usRKLB",
-        "name": "Rocket Lab",
-        "qty": 25,
-        "cost": 83.919
+        "code": "usTSM",
+        "name": "台积电",
+        "account": "futu",
+        "qty": 10,
+        "cost": 364.542,
+        "costAsOf": "2026-12-10",
+        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "accountPositions": [
+          {
+            "account": "futu",
+            "qty": 10,
+            "cost": 364.542
+          }
+        ]
       }
     ]
   },
@@ -316,58 +450,235 @@
     "cashManagementResidualCNY": 0.04
   },
   "cashManagement": {
-    "asOf": "2026-10-10",
-    "usdAsOf": "2026-10-12",
-    "usd": "富途美元货币基金（泰康开泰美元货币基金）",
-    "hkd": "富途港元货币基金",
-    "rmb": "境内券商投资备用金，自动回购；原余额沿用旧记录，已暂按券商截图所示人民币成交额 33737.55 元及估算费用 72.21 元扣减港股通腾讯买入款；T+2 清算后待核对最终扣款",
+    "asOf": "2026-12-10",
+    "usdAsOf": "2026-12-10",
+    "usd": "富途美元货基352.99＋长桥美元资金69.55（含在途股息14.70）",
+    "hkd": "富途港元货基38556.76＋长桥港元资金19287.30",
+    "rmb": "境内券商：沪市1天期逆回购本金135000元（12月11日到期）＋可用资金616.59元；逆回购非即时可提现现金，显示收益13.19元尚未另计",
     "futuUninvestedCash": 0,
-    "longbridgeCash": 0,
+    "longbridgeCash": 19287.3,
     "policy": "新增交易集中于富途；长桥只卖不买；券商资金非紧急一般不出金",
-    "source": "富途基金页面截图及用户确认；美元余额已按 2026-10-12 富途买入 10 股 AMZN（共 2610 美元）扣减，未计未知交易费用；港元余额已按 2026-11-27 入金 23439 港元及买入美团 300 股、成交额 19995 港元更新",
-    "reconciliationNote": "腾讯卖出回款单列待核对，未并入已记录现金；黄金ETF补录扣减8414元，手续费待补。105000元逆回购不另增现金。2026-11-27 富途港元余额暂按原记录加已确认入金、扣美团成交额计算，手续费及货基期间收益待核对。2026-12-02 长桥卖出美团300股，成交额19320港元单列待交收回款，已计入总资产；未并入富途货基，费用及交收净额待核对。"
+    "source": "用户2026-12-10 23:56长桥现金页、富途基金页及23:59境内券商持仓与资金截图；所有余额按快照替换旧值。富途截图仅显示货基，未另估证券现金。",
+    "reconciliationNote": "外币与境内资金均按2026-12-10截图校准，账户明细只汇总一次。逆回购135000元已包含在人民币135616.59元中，不另加；收益13.19元尚未计入。长桥余额通19716.68不额外叠加，美元在途股息14.70已含于69.55。旧腾讯及美团回款已由各账户余额快照覆盖，不再额外计入；这不确认各笔费用或转账路径。历史入金、换汇流水仍不完整，本次余额校准不作投资收益。",
+    "usdReconciliation": {
+      "status": "reconciled_by_balance",
+      "asOf": "2026-12-10",
+      "previousRecordedBalanceUSD": 1519.48,
+      "confirmedFutuFundUSD": 352.99,
+      "confirmedLongbridgeUSD": 69.55,
+      "confirmedAggregateUSD": 422.54,
+      "coveredTradeIds": [
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "note": "已按截图当前资金余额对账；相关历史成交不再次扣减。缺失历史入金及换汇流水仍未补齐，本次余额差额不记为投资收益，也不臆造入金。"
+    },
+    "hkdAsOf": "2026-12-10",
+    "longbridgeCashUSD": 69.55,
+    "accountBalances": [
+      {
+        "account": "futu",
+        "name": "高腾微财货币基金",
+        "currency": "HKD",
+        "amount": 38556.76,
+        "kind": "moneyMarketFund",
+        "cumulativeIncome": 78.46
+      },
+      {
+        "account": "futu",
+        "name": "泰康开泰美元货币基金",
+        "currency": "USD",
+        "amount": 352.99,
+        "kind": "moneyMarketFund",
+        "cumulativeIncome": 58.59
+      },
+      {
+        "account": "longbridge",
+        "name": "长桥港元资金（现金页口径）",
+        "currency": "HKD",
+        "amount": 19287.3,
+        "kind": "cashManagement"
+      },
+      {
+        "account": "longbridge",
+        "name": "长桥美元资金（含在途股息）",
+        "currency": "USD",
+        "amount": 69.55,
+        "availableAmount": 54.85,
+        "dividendsInTransit": 14.7,
+        "kind": "cashManagement"
+      },
+      {
+        "account": "main-cn",
+        "name": "沪市1天期逆回购",
+        "currency": "CNY",
+        "amount": 135000,
+        "kind": "reverseRepo",
+        "maturityDate": "2026-12-11",
+        "reportedInterest": 13.19,
+        "interestIncluded": false
+      },
+      {
+        "account": "main-cn",
+        "name": "境内券商可用资金",
+        "currency": "CNY",
+        "amount": 616.59,
+        "kind": "cash",
+        "withdrawableAmount": 612.71
+      }
+    ],
+    "balanceTongObservation": {
+      "displayedAmount": 19716.68,
+      "currency": null,
+      "includedSeparately": false,
+      "note": "余额通总持仓未显示币种；按账户总资产及分币种净值交叉核对，不额外叠加到现金明细。累计收益2426.44与最近收益1.90只留作参考，不另增资产。"
+    },
+    "absorbedPendingSettlements": {
+      "asOf": "2026-12-10",
+      "items": [
+        {
+          "id": "meituan-longbridge-sale-20261202",
+          "date": "2026-12-02",
+          "account": "长桥",
+          "currency": "HKD",
+          "amount": 19320,
+          "status": "pending",
+          "note": "美团300股×64.4港元；成交额未扣未知费用，交收净额待核对；长桥回款未假设转入富途"
+        },
+        {
+          "id": "tencent-sale-3",
+          "date": "2026-11-19",
+          "account": "长桥",
+          "currency": "HKD",
+          "amount": 28215.53,
+          "status": "pending",
+          "note": "仅扣截图佣金HKD8.47，其他费用待核对；未假设转入富途货基"
+        },
+        {
+          "id": "tencent-sale-1",
+          "date": "2026-11-12",
+          "account": "港股通",
+          "currency": "CNY",
+          "amount": 34320.41,
+          "status": "pending",
+          "note": "港股通按成交日快照汇率暂估，费用及人民币交收净额待核对"
+        },
+        {
+          "id": "tencent-sale-2",
+          "date": "2026-11-19",
+          "account": "港股通",
+          "currency": "CNY",
+          "amount": 30217.67,
+          "status": "pending",
+          "note": "港股通按成交日快照汇率暂估，费用及人民币交收净额待核对"
+        }
+      ],
+      "note": "境内券商及长桥资金采用12月10日余额截图替换旧值后，旧腾讯与美团回款不再单独计入资产；各笔成交费用及净交收额仍待对账，不由余额差额反推。"
+    },
+    "rmbAsOf": "2026-12-10",
+    "rmbReconciliation": {
+      "status": "reconciled_by_balance",
+      "asOf": "2026-12-10",
+      "previousRecordedBalanceCNY": 80287.84,
+      "reverseRepoPrincipal": 135000,
+      "availableCash": 616.59,
+      "withdrawableCash": 612.71,
+      "reportedInterest": 13.19,
+      "reportedAnnualRatePct": 1.31,
+      "maturityDate": "2026-12-11",
+      "confirmedAggregateCNY": 135616.59,
+      "note": "以截图替换余额，逆回购本金仅计一次；预计收益未与本金相加，到期不自动假设已到账；回款对账不等同确认历史费用与资金流。"
+    }
   },
   "cash": {
-    "usd": 1519.48,
-    "hkd": 5496.74,
-    "rmb": 80287.84
+    "usd": 422.54,
+    "hkd": 57844.06,
+    "rmb": 135616.59
   },
-  "pendingSettlements": [
-    {
-      "id": "meituan-longbridge-sale-20261202",
-      "date": "2026-12-02",
-      "account": "长桥",
-      "currency": "HKD",
-      "amount": 19320,
-      "status": "pending",
-      "note": "美团300股×64.4港元；成交额未扣未知费用，交收净额待核对；长桥回款未假设转入富途"
+  "pendingSettlements": [],
+  "usHoldingsReconciliation": {
+    "asOf": "2026-12-10",
+    "status": "confirmed",
+    "source": "用户确认当前全部美股持仓，长桥截图23:53、富途截图23:52（北京时间）",
+    "note": "账户持仓仅作为合并持仓的明细，不重复计入资产；成本按券商显示值校准，差异原因未确认。现金余额另行核对，不从账户总资产或日内市值倒推。",
+    "accountLabels": {
+      "longbridge": "长桥",
+      "futu": "富途"
     },
-    {
-      "id": "tencent-sale-1",
-      "date": "2026-11-12",
-      "account": "港股通",
-      "currency": "CNY",
-      "amount": 34320.41,
-      "status": "pending",
-      "note": "港股通按成交日快照汇率暂估，费用及人民币交收净额待核对"
-    },
-    {
-      "id": "tencent-sale-2",
-      "date": "2026-11-19",
-      "account": "港股通",
-      "currency": "CNY",
-      "amount": 30217.67,
-      "status": "pending",
-      "note": "港股通按成交日快照汇率暂估，费用及人民币交收净额待核对"
-    },
-    {
-      "id": "tencent-sale-3",
-      "date": "2026-11-19",
-      "account": "长桥",
-      "currency": "HKD",
-      "amount": 28215.53,
-      "status": "pending",
-      "note": "仅扣截图佣金HKD8.47，其他费用待核对；未假设转入富途货基"
-    }
-  ]
+    "costCorrections": [
+      {
+        "code": "usGOOG",
+        "previousQty": 20,
+        "previousCost": 160.03775,
+        "confirmedQty": 20,
+        "confirmedCost": 159.75075
+      },
+      {
+        "code": "usMSFT",
+        "previousQty": 18,
+        "previousCost": 396.809,
+        "confirmedQty": 18,
+        "confirmedCost": 395.0825
+      },
+      {
+        "code": "usNVDA",
+        "previousQty": 44,
+        "previousCost": 156.104341,
+        "confirmedQty": 44,
+        "confirmedCost": 155.86343182
+      },
+      {
+        "code": "usINTU",
+        "previousQty": 17,
+        "previousCost": 359.801,
+        "confirmedQty": 17,
+        "confirmedCost": 358.42152941
+      },
+      {
+        "code": "usMETA",
+        "previousQty": 8,
+        "previousCost": 578.6515,
+        "confirmedQty": 8,
+        "confirmedCost": 577.864
+      }
+    ]
+  },
+  "domesticHoldingsReconciliation": {
+    "asOf": "2026-12-10",
+    "source": "用户境内券商/港股通持仓截图23:59",
+    "holdings": [
+      {
+        "code": "sh518880",
+        "qty": 5000,
+        "cost": 7.897,
+        "currency": "CNY",
+        "marketValueCNY": 38545
+      },
+      {
+        "code": "sh600036",
+        "qty": 900,
+        "cost": 37.152,
+        "currency": "CNY",
+        "marketValueCNY": 38223
+      },
+      {
+        "code": "hk00506",
+        "qty": 10000,
+        "cost": 3.287,
+        "currency": "HKD",
+        "marketValueCNY": 32576.96
+      },
+      {
+        "code": "hk06049",
+        "qty": 1200,
+        "cost": 27.78,
+        "currency": "HKD",
+        "marketValueCNY": 26955.3
+      }
+    ],
+    "note": "股数均与原账本一致，仅按截图校准显示成本；港股通人民币历史成本沿用原冻结记录，不按当前汇率反推，精确人民币成本待交收单核对。无新建成交流水。"
+  }
 }

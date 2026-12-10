@@ -101,7 +101,8 @@ test('asset overview includes external balance once without changing portfolio p
     assert.match(supplemental, /账户外现金管理/);
     assert.match(supplemental, /130,680\.00/);
     assert.match(supplemental, /2026-10-10/);
-    assert.match(cashNote, /长桥现金：0\.00/);
+    assert.match(cashNote, /长桥港元资金：HK\$0\.00/);
+    assert.match(cashNote, /长桥美元资金：US\$0\.00/);
     const balances = vm.runInContext(`(function(){
         var snap=HISTORY_MAIN.snapshots[HISTORY_MAIN.snapshots.length-1];
         var old=calcMain(snap),current=calcMain(snap,true);
