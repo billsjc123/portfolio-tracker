@@ -1211,11 +1211,10 @@ function renderMain(d){
 
     // 饼图
     drawPie('m-pieSvg','m-pieLegend',[
-        {label:'待核对回款',value:d.pendingCNY,color:'#94a3b8'},
         {label:'A股',value:d.markets.cn.totalValueCNY,color:MC.cn},
         {label:'港股',value:d.markets.hk.totalValueCNY,color:MC.hk},
         {label:'美股',value:d.markets.us.totalValueCNY,color:MC.us},
-        {label:'券商现金及现金管理',value:d.cashCNY,color:MC.cash}
+        {label:'券商现金及现金管理',value:d.cashCNY+d.pendingCNY,color:MC.cash}
     ],total,'总资产');
 
     // TOP5
