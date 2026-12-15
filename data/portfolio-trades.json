@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-14",
   "trades": [
     {
       "id": 11,
@@ -935,6 +935,24 @@
       "account": "longbridge",
       "source": "用户确认全部卖出120股、成交价及理由；账户来自最近持仓截图；成交日按美东12月10日记录，未知费用待补",
       "reason": "超过25%的最大亏损上限，准备筹集现金投入优质低估资产"
+    },
+    {
+      "id": 66,
+      "date": "2026-12-11",
+      "code": "usNFLX",
+      "name": "奈飞",
+      "action": "buy",
+      "price": 62.17,
+      "qty": 70,
+      "currency": "USD",
+      "settleCcy": "USD",
+      "settleAmount": 4351.9,
+      "settlementStatus": "estimated",
+      "cashImpact": true,
+      "cashReconciliationStatus": "estimated_after_trade",
+      "account": "futu",
+      "reason": "加仓奈飞",
+      "source": "用户2026-12-14确认买入70股、成交价62.17美元；账户按此前约定集中于富途；成交日按美东12月11日暂记，待用户核对；未提供手续费，交收金额暂按成交额"
     }
   ],
   "cashFlows": [

@@ -195,15 +195,15 @@
       {
         "code": "usNFLX",
         "name": "奈飞",
-        "qty": 30,
-        "cost": 70.88,
-        "costAsOf": "2026-12-10",
-        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "qty": 100,
+        "cost": 64.783,
+        "costAsOf": "2026-12-14",
+        "costSource": "用户确认2026-12-11(美东)富途加仓70股@62.17；原30股成本70.88沿用12月10日截图；成本为加权值，未含手续费",
         "accountPositions": [
           {
             "account": "futu",
-            "qty": 30,
-            "cost": 70.88
+            "qty": 100,
+            "cost": 64.783
           }
         ],
         "account": "futu"
@@ -434,7 +434,7 @@
     "cashManagementResidualCNY": 0.04
   },
   "cashManagement": {
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-14",
     "usdAsOf": "2026-12-10",
     "usd": "富途美元货基352.99＋长桥美元资金暂估1607.95（含SOFI待交收回款1538.40，费用待核对）",
     "hkd": "富途港元货基38556.76＋长桥港元资金19287.30",
@@ -470,7 +470,7 @@
         "account": "futu",
         "name": "高腾微财货币基金",
         "currency": "HKD",
-        "amount": 38556.76,
+        "amount": 7251.76,
         "kind": "moneyMarketFund",
         "cumulativeIncome": 78.46
       },
@@ -478,7 +478,7 @@
         "account": "futu",
         "name": "泰康开泰美元货币基金",
         "currency": "USD",
-        "amount": 352.99,
+        "amount": 0.0,
         "kind": "moneyMarketFund",
         "cumulativeIncome": 58.59
       },
@@ -583,11 +583,22 @@
       "maturityDate": "2026-12-11",
       "confirmedAggregateCNY": 135616.59,
       "note": "以截图替换余额，逆回购本金仅计一次；预计收益未与本金相加，到期不自动假设已到账；回款对账不等同确认历史费用与资金流。"
+    },
+    "tradeAdjustment": {
+      "tradeId": 66,
+      "asOf": "2026-12-14",
+      "status": "source_confirmed_amount_estimated",
+      "buyAmountUSD": 4351.9,
+      "usdFromFutuFund": 352.99,
+      "usdFromHkdConversionUSD": 3998.91,
+      "hkdDeductedEstimate": 31305,
+      "fxUsedUSDHKD": 7.8284,
+      "note": "用户2026-12-15确认资金来自富途美元和港元现金（货基）；美元货基352.99美元全部用于买入，其余按12月10日汇率估算由港元补足；实际换汇价和费用未提供，扣减的港元金额为估算。"
     }
   },
   "cash": {
-    "usd": 1960.94,
-    "hkd": 57844.06,
+    "usd": 1607.95,
+    "hkd": 26539.06,
     "rmb": 135616.59
   },
   "pendingSettlements": [],
