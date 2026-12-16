@@ -5134,7 +5134,7 @@
     },
     {
       "date": "2026-12-16",
-      "dataTime": "2026-12-16T11:58:23.793Z",
+      "dataTime": "2026-12-16T19:13:55.941Z",
       "rates": {
         "USD_CNY": 6.707307,
         "HKD_CNY": 0.856158
@@ -5145,22 +5145,26 @@
           {
             "code": "009803",
             "name": "易方达中债7-10国开债C",
-            "shares": 19348.95,
-            "cost": 1.3019,
-            "costBasisCNY": 25190.07,
-            "reportedValueCNY": 25668.32,
-            "reportedNAV": 1.3266,
-            "navAsOf": "2026-10-09"
+            "shares": 23106.6,
+            "cost": 1.297901,
+            "costBasisCNY": 29990.07,
+            "reportedValueCNY": 30842.69,
+            "reportedNAV": 1.3348,
+            "navAsOf": "2026-12-16",
+            "sharesEstimated": true,
+            "reportedDayPnlCNY": -55.45
           },
           {
             "code": "001512",
             "name": "易方达中债3-5年国债",
-            "shares": 6058.71,
-            "cost": 1.3864,
-            "costBasisCNY": 8400,
-            "reportedValueCNY": 8494.31,
-            "reportedNAV": 1.402,
-            "navAsOf": "2026-10-09"
+            "shares": 6910.36,
+            "cost": 1.389219,
+            "costBasisCNY": 9600,
+            "reportedValueCNY": 9775.4,
+            "reportedNAV": 1.4146,
+            "navAsOf": "2026-12-16",
+            "sharesEstimated": true,
+            "reportedDayPnlCNY": -1.37
           }
         ]
       },
@@ -5188,5 +5192,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T11:58:23.794Z"
+  "lastUpdated": "2026-12-16T19:13:55.942Z"
 }
