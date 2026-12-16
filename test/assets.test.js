@@ -190,3 +190,31 @@ test('supplemental asset tables render every configured row without truncation',
     assert.match(tables, /备用资金 119/);
     assert.equal((tables.match(/<tr><td><div class="stock-name">备用资金 /g) || []).length, 120);
 });
+
+test('all-weather ETF and cash reconciliation preserves pre-check history and keeps current positions separate', () => {
+    const template = fs.readFileSync(path.join(ROOT, 'data/dashboard.template.html'), 'utf8');
+    const calc = template.slice(template.indexOf('function calcAW('), template.indexOf('function drawPie('));
+    const allweather = {
+        holdings: [{ code: 'sh518880', qty: 1200, cost: 9.373 }],
+        cash: { rmb: 385.69 },
+        etfReconciliation: {
+            asOf: '2026-12-16',
+            previousHoldings: [{ code: 'sh518880', qty: 900, cost: 9.652 }],
+            previousCash: { rmb: 30992.4 }
+        }
+    };
+    const context = vm.createContext({ CONFIG: { allweather }, DR: {} });
+    vm.runInContext(calc, context);
+    const snap = { date: '2026-12-15', prices: { sh518880: 7.563 } };
+    const old = context.calcAW(snap);
+    assert.equal(old.stocks[0].qty, 900);
+    assert.equal(old.stocks[0].cost, 9.652);
+    assert.equal(old.cash.rmb, 30992.4);
+    assert.equal(old.totalValueCNY.toFixed(2), '37799.10');
+    for (const current of [context.calcAW(snap, true), context.calcAW({ ...snap, date: '2026-12-16' })]) {
+        assert.equal(current.stocks[0].qty, 1200);
+        assert.equal(current.stocks[0].cost, 9.373);
+        assert.equal(current.cashCNY, 385.69);
+        assert.equal(current.totalValueCNY.toFixed(2), '9461.29');
+    }
+});

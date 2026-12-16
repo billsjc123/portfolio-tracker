@@ -285,6 +285,11 @@ tr.tot { background: #eef2ff !important; font-weight: 600; }
 }
 .time-filter button.active { background: #fff; color: var(--primary); box-shadow: 0 1px 3px rgba(0,0,0,0.1); font-weight: 600; }
 .time-filter button:hover:not(.active) { color: var(--text); }
+.chart-range-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; padding: 10px 12px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; }
+.chart-range-bar .range-label { font-size: 12px; color: var(--text-muted); font-weight: 600; }
+.chart-range-bar .range-date { display: flex; align-items: center; gap: 4px; font-size: 11px; color: var(--text-muted); }
+.chart-range-bar input[type="date"] { border: 1px solid #cbd5e1; border-radius: 6px; padding: 4px 6px; font-size: 11px; color: var(--text); background: #fff; max-width: 135px; }
+.range-summary { margin-left: auto; font-size: 11px; color: var(--text-muted); }
 
 /* ============= 移动端适配 ============= */
 @media (max-width: 900px) {
@@ -359,6 +364,9 @@ tr.tot { background: #eef2ff !important; font-weight: 600; }
 
     .time-filter { padding: 2px; }
     .time-filter button { padding: 4px 8px; font-size: 11px; }
+    .chart-range-bar { padding: 8px; gap: 6px; }
+    .chart-range-bar input[type="date"] { max-width: 125px; }
+    .range-summary { width: 100%; margin-left: 0; }
 
     .footer { padding: 16px 8px; font-size: 11px; }
     .research-grid { grid-template-columns: 1fr; gap: 12px; padding: 12px; }
@@ -416,7 +424,7 @@ tr.tot { background: #eef2ff !important; font-weight: 600; }
             <div class="asset-legend">
                 <div class="asset-legend-item"><span class="asset-legend-dot asset-main-color"></span><span class="asset-legend-label">主账户</span><strong class="asset-legend-value" id="assets-main">--</strong><span class="asset-legend-share" id="assets-main-share">--</span></div>
                 <div class="asset-legend-item"><span class="asset-legend-dot asset-aw-color"></span><span class="asset-legend-label">全天候</span><strong class="asset-legend-value" id="assets-aw">--</strong><span class="asset-legend-share" id="assets-aw-share">--</span></div>
-                <div class="asset-legend-item"><span class="asset-legend-dot asset-external-color"></span><span class="asset-legend-label">账户外现金（含余款）</span><strong class="asset-legend-value" id="assets-external">--</strong><span class="asset-legend-share" id="assets-external-share">--</span></div>
+                <div class="asset-legend-item"><span class="asset-legend-dot asset-external-color"></span><span class="asset-legend-label">账户外现金及在途款</span><strong class="asset-legend-value" id="assets-external">--</strong><span class="asset-legend-share" id="assets-external-share">--</span></div>
                 <div class="asset-legend-item"><span class="asset-legend-dot asset-bonds-color"></span><span class="asset-legend-label">独立债基</span><strong class="asset-legend-value" id="assets-bonds">--</strong><span class="asset-legend-share" id="assets-bonds-share">--</span></div>
             </div>
         </div>
@@ -471,9 +479,21 @@ tr.tot { background: #eef2ff !important; font-weight: 600; }
         <div class="box"><h3>&#x1F3C6; 个股市值 TOP5</h3><div class="top5-list" id="m-top5List"></div></div>
     </div>
 
+    <div class="chart-range-bar" id="m-rangeBar">
+        <span class="range-label">时间区间</span>
+        <div class="time-filter" id="m-rangeFilter">
+            <button data-range="7">近7天</button>
+            <button data-range="15">近15天</button>
+            <button data-range="30">近30天</button>
+            <button data-range="0" class="active">全部</button>
+        </div>
+        <label class="range-date">起 <input type="date" id="m-startDate" aria-label="主账户起始日期"></label>
+        <label class="range-date">止 <input type="date" id="m-endDate" aria-label="主账户结束日期"></label>
+        <span class="range-summary" id="m-rangeSummary">--</span>
+    </div>
     <div class="row2" style="margin-bottom:20px">
         <div class="box">
-            <h3>&#x1F4C9; 累计盈亏变化</h3>
+            <h3 id="m-pnlTitle">&#x1F4C9; 累计盈亏变化</h3>
             <div style="display:flex;gap:16px;margin-bottom:10px">
                 <span style="font-size:12px;color:var(--text-muted)">最新: <strong id="m-pnlVal">--</strong></span>
                 <span style="font-size:12px;color:var(--text-muted)">数据: <strong id="m-chartPoints2">0</strong> 天</span>
@@ -481,18 +501,10 @@ tr.tot { background: #eef2ff !important; font-weight: 600; }
             <svg id="m-pnlSvg" viewBox="0 0 460 200" width="100%" height="200" style="background:#f8fafc;border-radius:8px"></svg>
         </div>
         <div class="box">
-            <h3>&#x1F4C8; 累计收益率变化</h3>
-            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px">
-                <div style="display:flex;gap:16px">
-                    <span style="font-size:12px;color:var(--text-muted)">最新: <strong id="m-yieldVal">--</strong></span>
-                    <span style="font-size:12px;color:var(--text-muted)">数据: <strong id="m-chartPoints3">0</strong> 天</span>
-                </div>
-                <div class="time-filter" id="m-yieldFilter">
-                    <button data-range="7">近7天</button>
-                    <button data-range="15">近15天</button>
-                    <button data-range="30">近30天</button>
-                    <button data-range="0" class="active">全部</button>
-                </div>
+            <h3 id="m-yieldTitle">&#x1F4C8; 累计收益率变化</h3>
+            <div style="display:flex;gap:16px;margin-bottom:10px">
+                <span style="font-size:12px;color:var(--text-muted)">最新: <strong id="m-yieldVal">--</strong></span>
+                <span style="font-size:12px;color:var(--text-muted)">数据: <strong id="m-chartPoints3">0</strong> 天</span>
             </div>
             <svg id="m-yieldSvg" viewBox="0 0 460 200" width="100%" height="200" style="background:#f8fafc;border-radius:8px"></svg>
         </div>
@@ -546,9 +558,21 @@ tr.tot { background: #eef2ff !important; font-weight: 600; }
     <div class="row2">
         <div class="box"><h3>&#x1F967; 仓位分布</h3><div class="pie-container"><svg id="aw-pieSvg" viewBox="0 0 200 200" width="180" height="180"></svg><div class="pie-legend" id="aw-pieLegend"></div></div></div>
     </div>
+    <div class="chart-range-bar" id="aw-rangeBar">
+        <span class="range-label">时间区间</span>
+        <div class="time-filter" id="aw-rangeFilter">
+            <button data-range="7">近7天</button>
+            <button data-range="15">近15天</button>
+            <button data-range="30">近30天</button>
+            <button data-range="0" class="active">全部</button>
+        </div>
+        <label class="range-date">起 <input type="date" id="aw-startDate" aria-label="全天候起始日期"></label>
+        <label class="range-date">止 <input type="date" id="aw-endDate" aria-label="全天候结束日期"></label>
+        <span class="range-summary" id="aw-rangeSummary">--</span>
+    </div>
     <div class="row2" style="margin-bottom:20px">
         <div class="box">
-            <h3>&#x1F4C9; 累计收益变化</h3>
+            <h3 id="aw-pnlTitle">&#x1F4C9; 累计收益变化</h3>
             <div style="display:flex;gap:16px;margin-bottom:10px">
                 <span style="font-size:12px;color:var(--text-muted)">最新: <strong id="aw-pnlVal">--</strong></span>
                 <span style="font-size:12px;color:var(--text-muted)">数据: <strong id="aw-chartPoints2">0</strong> 天</span>
@@ -556,18 +580,10 @@ tr.tot { background: #eef2ff !important; font-weight: 600; }
             <svg id="aw-pnlSvg" viewBox="0 0 460 200" width="100%" height="200" style="background:#f8fafc;border-radius:8px"></svg>
         </div>
         <div class="box">
-            <h3>&#x1F4C8; 累计收益率变化</h3>
-            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px">
-                <div style="display:flex;gap:16px">
-                    <span style="font-size:12px;color:var(--text-muted)">最新: <strong id="aw-yieldVal">--</strong></span>
-                    <span style="font-size:12px;color:var(--text-muted)">数据: <strong id="aw-chartPoints3">0</strong> 天</span>
-                </div>
-                <div class="time-filter" id="aw-yieldFilter">
-                    <button data-range="7">近7天</button>
-                    <button data-range="15">近15天</button>
-                    <button data-range="30">近30天</button>
-                    <button data-range="0" class="active">全部</button>
-                </div>
+            <h3 id="aw-yieldTitle">&#x1F4C8; 累计收益率变化</h3>
+            <div style="display:flex;gap:16px;margin-bottom:10px">
+                <span style="font-size:12px;color:var(--text-muted)">最新: <strong id="aw-yieldVal">--</strong></span>
+                <span style="font-size:12px;color:var(--text-muted)">数据: <strong id="aw-chartPoints3">0</strong> 天</span>
             </div>
             <svg id="aw-yieldSvg" viewBox="0 0 460 200" width="100%" height="200" style="background:#f8fafc;border-radius:8px"></svg>
         </div>
@@ -763,7 +779,12 @@ function calcAW(snap,useCurrentFunds){
     var awc=CONFIG.allweather||{holdings:[],funds:[],cash:{rmb:0}};
     var stocks=[],tv=0,tc=0,tdp=0;
     var awPrices=snap.prices||{},awChg=snap.changePct||{};
-    awc.holdings.forEach(function(h){
+    // 核对日只确认当前余额，较早的快照仍用原账面份额和现金。
+    var etfCheck=awc.etfReconciliation;
+    var beforeCheck=!useCurrentFunds&&etfCheck&&snap.date<etfCheck.asOf;
+    var holdings=beforeCheck?etfCheck.previousHoldings:awc.holdings;
+    var cash=beforeCheck?etfCheck.previousCash:awc.cash;
+    holdings.forEach(function(h){
         var p=awPrices[h.code]||0,cp=awChg[h.code]||0;
         var mv=h.qty*p,cv=h.qty*h.cost,pnl=mv-cv,dp=mv*cp/100;
         tv+=mv;tc+=cv;tdp+=dp;
@@ -783,11 +804,11 @@ function calcAW(snap,useCurrentFunds){
         tv+=mv;tc+=cv;
         stocks.push({code:f.code,name:f.name,qty:f.shares,cost:f.cost,price:nav,chgPct:0,mv_orig:mv,pnl_orig:pnl,dayPnl_orig:0,pnlPct_orig:cv>0?pnl/cv*100:0,mv_cny:mv,cost_cny:cv,pnl_cny:pnl,pnlPct_cny:cv>0?pnl/cv*100:0});
     });
-    var cashCNY=awc.cash.rmb||0;
+    var cashCNY=cash.rmb||0;
     var total=tv+cashCNY;
     var awRealized=snap.awRealizedPnL_CNY||0;
     var totalPnlCNY=tv-tc+awRealized;
-    return {stocks:stocks,rates:r,cashCNY:cashCNY,cash:awc.cash,stockValueCNY:tv,totalValueCNY:total,totalPnlCNY:totalPnlCNY,totalPnlPctCNY:tc>0?totalPnlCNY/tc*100:0,totalDayPnlCNY:tdp,totalDayPnlPctCNY:total>0?tdp/total*100:0,realizedPnLCNY:awRealized};
+    return {stocks:stocks,rates:r,cashCNY:cashCNY,cash:cash,stockValueCNY:tv,totalValueCNY:total,totalPnlCNY:totalPnlCNY,totalPnlPctCNY:tc>0?totalPnlCNY/tc*100:0,totalDayPnlCNY:tdp,totalDayPnlPctCNY:total>0?tdp/total*100:0,realizedPnLCNY:awRealized};
 }
 
 // ==================== 饼图 ====================
@@ -942,52 +963,116 @@ function showTooltip(evt, date, value, prefix, suffix, isUp){
 }
 function hideTooltip(){ document.getElementById('chartTooltip').style.display='none'; }
 
-// ==================== 时间筛选 ====================
-var yieldFilterMain=0, yieldFilterAW=0; // 0=全部
+// ==================== 时间区间 ====================
+var yieldFilterMain=0,yieldFilterAW=0;
+var customStartMain='',customEndMain='',customStartAW='',customEndAW='';
+var chartRangeState={};
 
-function setupYieldFilters(){
-    var mf=document.getElementById('m-yieldFilter');
-    if(mf){
-        mf.querySelectorAll('button').forEach(function(b){
-            b.addEventListener('click',function(){
-                mf.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
-                this.classList.add('active');
-                yieldFilterMain=parseInt(this.dataset.range)||0;
-                drawYieldChart();
-            });
-        });
-    }
-    var af=document.getElementById('aw-yieldFilter');
-    if(af){
-        af.querySelectorAll('button').forEach(function(b){
-            b.addEventListener('click',function(){
-                af.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
-                this.classList.add('active');
-                yieldFilterAW=parseInt(this.dataset.range)||0;
-                drawAWYieldChart();
-            });
-        });
-    }
+function addDaysISO(date,days){
+    var d=new Date(date+'T00:00:00Z');
+    d.setUTCDate(d.getUTCDate()+days);
+    return d.toISOString().slice(0,10);
 }
 
-// Helper: apply time filter to snapshots
-function filterSnaps(snaps, days){
-    if(!days||days<=0||snaps.length<=days)return snaps;
-    return snaps.slice(snaps.length-days);
+function setupRangeFilters(){
+    [['m',function(v){yieldFilterMain=v},function(){return customStartMain},function(v){customStartMain=v},function(){return customEndMain},function(v){customEndMain=v},function(){drawPnLChart();drawYieldChart()}],
+     ['aw',function(v){yieldFilterAW=v},function(){return customStartAW},function(v){customStartAW=v},function(){return customEndAW},function(v){customEndAW=v},function(){drawAWPnLChart();drawAWYieldChart()}]]
+    .forEach(function(item){
+        var prefix=item[0],setDays=item[1],setStart=item[3],setEnd=item[5],redraw=item[6];
+        var filter=document.getElementById(prefix+'-rangeFilter');
+        var start=document.getElementById(prefix+'-startDate');
+        var end=document.getElementById(prefix+'-endDate');
+        if(!filter||!start||!end)return;
+        var limits=chartRangeState[prefix]||{};
+        start.min=limits.min;start.max=limits.max;end.min=limits.min;end.max=limits.max;
+        filter.querySelectorAll('button').forEach(function(b){
+            b.addEventListener('click',function(){
+                filter.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+                this.classList.add('active');
+                setDays(parseInt(this.dataset.range)||0);
+                setStart('');setEnd('');start.value='';end.value='';
+                redraw();
+            });
+        });
+        function applyCustom(){
+            var s=start.value,e=end.value;
+            if(!s&&!e)return;
+            if(!s)s=e;
+            if(!e)e=s;
+            if(limits.min)s=s<limits.min?limits.min:s;
+            if(limits.max)s=s>limits.max?limits.max:s;
+            if(limits.min)e=e<limits.min?limits.min:e;
+            if(limits.max)e=e>limits.max?limits.max:e;
+            if(e<s){var tmp=s;s=e;e=tmp;}
+            start.value=s;end.value=e;
+            setStart(s);setEnd(e);
+            setDays(-1);
+            filter.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+            redraw();
+        }
+        start.addEventListener('change',applyCustom);
+        end.addEventListener('change',applyCustom);
+    });
+}
+
+function mainRangeResult(){
+    return rangeResult('m',HISTORY_MAIN.snapshots,yieldFilterMain,customStartMain,customEndMain,calcMain);
+}
+
+function awRangeResult(){
+    return rangeResult('aw',HISTORY_AW.snapshots,yieldFilterAW,customStartAW,customEndAW,function(s){
+        var p=calcAW(s);
+        return {cumulativePnlCNY:p.totalPnlCNY,totalValueCNY:p.totalValueCNY,totalPnlPctCNY:p.totalPnlPctCNY};
+    });
+}
+
+function rangeResult(prefix,snaps,days,customStart,customEnd,calc){
+    var all=snaps||[];
+    if(!all.length)return null;
+    var limits=chartRangeState[prefix]||{};
+    var minDate=limits.min||all[0].date,maxDate=limits.max||all[all.length-1].date;
+    var full=days===0||days==null;
+    var selected=all,startDate=minDate,endDate=maxDate;
+    if(!full&&days>0){
+        selected=all.slice(-days);
+        if(selected.length){endDate=selected[selected.length-1].date;startDate=addDaysISO(endDate,1-days);}
+    }else if(customStart||customEnd){
+        startDate=customStart||minDate;endDate=customEnd||maxDate;
+        if(endDate<startDate){var tmp=startDate;startDate=endDate;endDate=tmp;}
+        selected=all.filter(function(x){return x.date>=startDate&&x.date<=endDate});
+    }
+    if(!selected.length)return null;
+    var portfolio=selected.map(calc);
+    var basePnl=portfolio[0].cumulativePnlCNY;
+    var baseAsset=portfolio[0].totalValueCNY-basePnl;
+    var points=portfolio.map(function(p,i){
+        var v=full?p.cumulativePnlCNY:p.cumulativePnlCNY-basePnl;
+        return {date:selected[i].date,pnl:v,yield:baseAsset>0?v/baseAsset*100:0};
+    });
+    return {prefix:prefix,full:full,snaps:selected,points:points,start:startDate,end:endDate,pointCount:selected.length};
+}
+
+function rangeDisplay(r,prefix){
+    var label=r.full?'全部':'所选区间';
+    var heading=r.full?'累计':'区间';
+    document.getElementById(prefix+'-pnlTitle').innerHTML='&#x1F4C9; '+heading+'盈亏变化';
+    document.getElementById(prefix+'-yieldTitle').innerHTML='&#x1F4C8; '+heading+'收益率变化';
+    var last=r.points[r.points.length-1];
+    var text=label+' '+r.start+' 至 '+r.end+'：盈亏 <span class="'+clr(last.pnl)+'">¥'+sgn(last.pnl,2)+'</span> · 收益率 <span class="'+clr(last.yield)+'">'+sgn(last.yield,2)+'%</span>';
+    if(!r.full)text+=' <span style="color:#94a3b8">（起点归零）</span>';
+    document.getElementById(prefix+'-rangeSummary').innerHTML=text;
 }
 
 // ==================== 历史曲线 ====================
 function drawPnLChart(){
-    var snaps=HISTORY_MAIN.snapshots;
-    if(snaps.length<1)return;
-    var portfolios=snaps.map(function(s){return calcMain(s)});
+    var r=mainRangeResult();
+    if(!r)return;
+    var snaps=r.snaps;
     var dates=snaps.map(function(s){return s.date.slice(5)});
-    // “累计盈亏” = 当日未实现盈亏 + 截至当日已实现盈亏。
-    var pnls=portfolios.map(function(p){return p.cumulativePnLCNY});
-
-    document.getElementById('m-chartPoints2').textContent=snaps.length;
-    var last=portfolios[portfolios.length-1];
-    document.getElementById('m-pnlVal').innerHTML='<span class="'+clr(last.cumulativePnLCNY)+'">¥'+sgn(last.cumulativePnLCNY,2)+'</span>';
+    var pnls=r.points.map(function(p){return p.pnl});
+    document.getElementById('m-chartPoints2').textContent=r.pointCount;
+    var last=pnls[pnls.length-1];
+    document.getElementById('m-pnlVal').innerHTML='<span class="'+clr(last)+'">¥'+sgn(last,2)+'</span>';
 
     var svg=document.getElementById('m-pnlSvg');
     var W=460,H=200,pad={t:20,r:20,b:42,l:64};
@@ -1053,16 +1138,15 @@ function drawPnLChart(){
 }
 
 function drawYieldChart(){
-    var snaps=filterSnaps(HISTORY_MAIN.snapshots, yieldFilterMain);
-    if(snaps.length<1)return;
-    var portfolios=snaps.map(function(s){return calcMain(s)});
+    var r=mainRangeResult();
+    if(!r)return;
+    var snaps=r.snaps;
     var dates=snaps.map(function(s){return s.date.slice(5)});
-    // 收益率与累计盈亏使用相同的、当日冻结的持仓状态和已实现盈亏。
-    var yields=portfolios.map(function(p){return p.cumulativePnlPctCNY});
-
-    document.getElementById('m-chartPoints3').textContent=snaps.length;
-    var last=portfolios[portfolios[portfolios.length-1]?portfolios.length-1:0];
-    document.getElementById('m-yieldVal').innerHTML='<span class="'+clr(last.cumulativePnlPctCNY)+'">'+sgn(last.cumulativePnlPctCNY,2)+'%</span>';
+    var yields=r.points.map(function(p){return p.yield});
+    rangeDisplay(r,'m');
+    document.getElementById('m-chartPoints3').textContent=r.pointCount;
+    var last=yields[yields.length-1];
+    document.getElementById('m-yieldVal').innerHTML='<span class="'+clr(last)+'">'+sgn(last,2)+'%</span>';
 
     var svg=document.getElementById('m-yieldSvg');
     var W=460,H=200,pad={t:20,r:20,b:42,l:60};
@@ -1147,7 +1231,7 @@ function renderSupplementalAssetTables(){
     if(assets.length){
         var externalTotal=assets.reduce(function(sum,asset){return sum+asset.balance;},0);
         html+='<div class="section"><div class="section-header"><div class="section-title">账户外现金管理<span class="mkt-tag taw">CASH+</span></div></div>'
-            +'<table><thead><tr><th>产品</th><th>余额(¥)</th><th>确认日</th><th>流动性</th></tr></thead><tbody>';
+            +'<table><thead><tr><th>产品</th><th>余额(¥)</th><th>记录日</th><th>流动性</th></tr></thead><tbody>';
         assets.forEach(function(asset){
             html+='<tr><td><div class="stock-name">'+escapeHtml(asset.name)+'</div></td><td class="mono">¥'+fmt(asset.balance,2)+'</td>'
                 +'<td>'+escapeHtml(asset.asOf)+'</td><td>'+escapeHtml(asset.liquidity)+'</td></tr>';
@@ -1170,7 +1254,7 @@ function renderSupplementalAssetTables(){
             +'<td class="mono pnl-'+clr(summary.pnl)+'">'+sgn(summary.pnl,2)+'</td><td class="mono">'+(summary.pct==null?'收益率不适用':sgn(summary.pct,2)+'%')+'</td></tr></tbody></table>'
             +'<details class="section-note"><summary>估值日期与计算口径</summary>'
             +'<p>记录日：'+escapeHtml(reserve.asOf)+'；'+escapeHtml(reserve.source)+'。</p>'
-            +'<p>收益率＝截图持有收益÷（持有金额－持有收益），非年化；持有金额已含收益，总资产不再加一次收益。</p>'
+            +'<p>收益率＝持有收益÷（持有金额－持有收益），非年化；持有金额已含收益，总资产不再加一次收益。</p>'
             +'<p>'+escapeHtml(reserve.note)+' 理财通活期+余款 ¥'+fmt(reserve.cashManagementResidualCNY,2)+' 单独计入顶部总额。</p>'
             +'</details></div>';
     }
@@ -1310,15 +1394,14 @@ function renderAW(d){
 
 // ==================== 全天候图表 ====================
 function drawAWPnLChart(){
-    var snaps=HISTORY_AW.snapshots;
-    if(snaps.length<1)return;
-    var portfolios=snaps.map(function(s){return calcAW(s)});
+    var r=awRangeResult();
+    if(!r)return;
+    var snaps=r.snaps;
     var dates=snaps.map(function(s){return s.date.slice(5)});
-    var pnls=portfolios.map(function(p){return p.totalPnlCNY});
-
-    document.getElementById('aw-chartPoints2').textContent=snaps.length;
-    var last=portfolios[portfolios.length-1];
-    document.getElementById('aw-pnlVal').innerHTML='<span class="'+clr(last.totalPnlCNY)+'">¥'+sgn(last.totalPnlCNY,2)+'</span>';
+    var pnls=r.points.map(function(p){return p.pnl});
+    document.getElementById('aw-chartPoints2').textContent=r.pointCount;
+    var last=pnls[pnls.length-1];
+    document.getElementById('aw-pnlVal').innerHTML='<span class="'+clr(last)+'">¥'+sgn(last,2)+'</span>';
 
     var svg=document.getElementById('aw-pnlSvg');
     var W=460,H=200,pad={t:20,r:20,b:42,l:64};
@@ -1379,15 +1462,15 @@ function drawAWPnLChart(){
 }
 
 function drawAWYieldChart(){
-    var snaps=filterSnaps(HISTORY_AW.snapshots, yieldFilterAW);
-    if(snaps.length<1)return;
-    var portfolios=snaps.map(function(s){return calcAW(s)});
+    var r=awRangeResult();
+    if(!r)return;
+    var snaps=r.snaps;
     var dates=snaps.map(function(s){return s.date.slice(5)});
-    var yields=portfolios.map(function(p){return p.totalPnlPctCNY});
-
-    document.getElementById('aw-chartPoints3').textContent=snaps.length;
-    var last=portfolios[portfolios.length-1];
-    document.getElementById('aw-yieldVal').innerHTML='<span class="'+clr(last.totalPnlPctCNY)+'">'+sgn(last.totalPnlPctCNY,2)+'%</span>';
+    var yields=r.points.map(function(p){return p.yield});
+    rangeDisplay(r,'aw');
+    document.getElementById('aw-chartPoints3').textContent=r.pointCount;
+    var last=yields[yields.length-1];
+    document.getElementById('aw-yieldVal').innerHTML='<span class="'+clr(last)+'">'+sgn(last,2)+'%</span>';
 
     var svg=document.getElementById('aw-yieldSvg');
     var W=460,H=200,pad={t:20,r:20,b:42,l:60};
@@ -1669,7 +1752,7 @@ function renderAssetOverview(){
     var parts=[
         {key:'main',name:'主账户',value:d.main,color:'asset-main-color'},
         {key:'aw',name:'全天候',value:d.aw,color:'asset-aw-color'},
-        {key:'external',name:'账户外现金（含余款）',value:d.external+d.residual,color:'asset-external-color'},
+        {key:'external',name:'账户外现金及在途款',value:d.external+d.residual,color:'asset-external-color'},
         {key:'bonds',name:'独立债基',value:d.bonds,color:'asset-bonds-color'}
     ];
     parts.forEach(function(part){
@@ -1687,11 +1770,14 @@ function renderAssetOverview(){
     }else{
         document.getElementById('assets-bonds-pnl').textContent='未登记独立债基';
     }
+    if(CONFIG.allweather.etfReconciliation){
+        document.getElementById('assets-aw-date').textContent+=' · 中金现金 ¥'+fmt(CONFIG.allweather.cash.rmb,2)+' · ETF 与现金核对日 '+CONFIG.allweather.etfReconciliation.asOf;
+    }
     if(CONFIG.allweather.fundReconciliation){
         var reconciliation=CONFIG.allweather.fundReconciliation;
-        document.getElementById('assets-aw-date').textContent+='；债基份额核对日：'+reconciliation.asOf+'；'+reconciliation.source;
+        document.getElementById('assets-aw-date').textContent+='；债基余额核对日：'+(reconciliation.balanceAsOf||reconciliation.asOf)+'；'+reconciliation.source;
     }
-    document.getElementById('assets-note').textContent=(d.pending?'暂按独立资产计入，待确认与原账户现金是否重叠。':'')+(d.residual?'账户外现金管理图例含理财通活期+余款 ¥'+fmt(d.residual,2)+'。':'')+'总额汇总各账户最近可用估值及手工余额，数据日期可能不同；不回填历史收益，不表示所有资产均可即时赎回。';
+    document.getElementById('assets-note').textContent=(d.pending?'账户外资产包含待确认金额，到账前不可用。':'')+(d.residual?'账户外现金管理图例含理财通活期+余款 ¥'+fmt(d.residual,2)+'。':'')+'总额汇总各账户最近可用估值及手工余额，数据日期可能不同；不回填历史收益，不表示所有资产均可即时赎回。';
 }
 
 function renderAll(){
@@ -2103,7 +2189,9 @@ try{
     if(awSnap)  renderAW(calcAW(awSnap,true));
     renderTrades();
     renderResearch();
-    setupYieldFilters();
+    chartRangeState.m={min:(HISTORY_MAIN.snapshots[0]||{}).date||'',max:(HISTORY_MAIN.snapshots[HISTORY_MAIN.snapshots.length-1]||{}).date||''};
+    chartRangeState.aw={min:(HISTORY_AW.snapshots[0]||{}).date||'',max:(HISTORY_AW.snapshots[HISTORY_AW.snapshots.length-1]||{}).date||''};
+    setupRangeFilters();
 
     var companyHash=location.hash.match(/^#company=(.+)$/);
     if(companyHash)openCompanyDetail(decodeURIComponent(companyHash[1]),'main');

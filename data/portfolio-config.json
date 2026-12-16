@@ -1,6 +1,6 @@
 {
   "name": "Bill 持仓组合",
-  "lastUpdated": "2026-12-10T16:34:19.905Z",
+  "lastUpdated": "2026-12-16T16:15:13.603Z",
   "holdings": {
     "cn": [
       {
@@ -231,70 +231,74 @@
       {
         "code": "sz159632",
         "name": "纳斯达克ETF华安",
-        "qty": 100,
-        "cost": -4.793
+        "qty": 3100,
+        "cost": 2.255
       },
       {
         "code": "sh513650",
         "name": "标普500ETF南方",
-        "qty": 2400,
-        "cost": 1.617
+        "qty": 5400,
+        "cost": 1.834
       },
       {
         "code": "sh512890",
         "name": "红利低波ETF华泰柏瑞",
-        "qty": 11000,
-        "cost": 1.168
+        "qty": 14000,
+        "cost": 1.181
       },
       {
         "code": "sh518880",
         "name": "黄金ETF华安",
-        "qty": 900,
-        "cost": 9.652
+        "qty": 1200,
+        "cost": 9.373
       },
       {
         "code": "sz159981",
         "name": "能源化工ETF建信",
-        "qty": 3600,
-        "cost": 1.453
+        "qty": 5100,
+        "cost": 1.569
       },
       {
         "code": "sh512400",
         "name": "有色金属ETF南方",
-        "qty": 2200,
-        "cost": 2.044
+        "qty": 3400,
+        "cost": 1.838
       },
       {
         "code": "sz159985",
         "name": "豆粕ETF华夏",
-        "qty": 2200,
-        "cost": 2.069
+        "qty": 3700,
+        "cost": 2.146
       }
     ],
     "funds": [
       {
         "code": "009803",
         "name": "易方达中债7-10国开债C",
-        "shares": 19348.95,
-        "cost": 1.3019,
-        "costBasisCNY": 25190.07,
-        "reportedValueCNY": 25668.32,
-        "reportedNAV": 1.3266,
-        "navAsOf": "2026-10-09"
+        "shares": 23106.6,
+        "cost": 1.297901,
+        "costBasisCNY": 29990.07,
+        "reportedValueCNY": 30842.69,
+        "reportedNAV": 1.3348,
+        "navAsOf": "2026-12-16",
+        "sharesEstimated": true,
+        "reportedDayPnlCNY": -55.45
       },
       {
         "code": "001512",
         "name": "易方达中债3-5年国债",
-        "shares": 6058.71,
-        "cost": 1.3864,
-        "costBasisCNY": 8400,
-        "reportedValueCNY": 8494.31,
-        "reportedNAV": 1.402,
-        "navAsOf": "2026-10-09"
+        "shares": 6910.36,
+        "cost": 1.389219,
+        "costBasisCNY": 9600,
+        "reportedValueCNY": 9775.4,
+        "reportedNAV": 1.4146,
+        "navAsOf": "2026-12-16",
+        "sharesEstimated": true,
+        "reportedDayPnlCNY": -1.37
       }
     ],
     "cash": {
-      "rmb": 30992.4
+      "rmb": 385.69
     },
     "targets": [
       {
@@ -382,7 +386,7 @@
     "awRealizedPnL_CNY": 0,
     "fundReconciliation": {
       "asOf": "2026-10-10",
-      "source": "用户截图，净值日期2026-10-09；当前总份额已包含历次定投及红利再投，不另加127.63份",
+      "source": "12月16日按理财通截图更新持有金额及持有收益。份额由持有金额和当日单位净值反推，尚未核实。",
       "previousFunds": [
         {
           "code": "009803",
@@ -397,8 +401,65 @@
           "cost": 1.3838
         }
       ],
-      "funding": "银行卡定投，不扣券商现金；未回填未知成交份额或历史交易",
-      "etfStatus": "ETF持仓未改，计划买入不作为已成交"
+      "funding": "仅更新当前余额，不推定买卖、分红或资金来源，不扣减中金现金。",
+      "etfStatus": "ETF持仓未改，计划买入不作为已成交",
+      "balanceAsOf": "2026-12-16",
+      "navSources": {
+        "009803": "https://fundf10.eastmoney.com/tsdata_009803.html",
+        "001512": "https://fundf10.eastmoney.com/zcpz_001512.html"
+      }
+    },
+    "etfReconciliation": {
+      "asOf": "2026-12-16",
+      "source": "中金持仓截图，按券商显示的份额、单位成本和现金总额核对。成交日期、费用及资金流水未提供。",
+      "withdrawableCNY": 385.63,
+      "previousHoldings": [
+        {
+          "code": "sz159632",
+          "name": "纳斯达克ETF华安",
+          "qty": 100,
+          "cost": -4.793
+        },
+        {
+          "code": "sh513650",
+          "name": "标普500ETF南方",
+          "qty": 2400,
+          "cost": 1.617
+        },
+        {
+          "code": "sh512890",
+          "name": "红利低波ETF华泰柏瑞",
+          "qty": 11000,
+          "cost": 1.168
+        },
+        {
+          "code": "sh518880",
+          "name": "黄金ETF华安",
+          "qty": 900,
+          "cost": 9.652
+        },
+        {
+          "code": "sz159981",
+          "name": "能源化工ETF建信",
+          "qty": 3600,
+          "cost": 1.453
+        },
+        {
+          "code": "sh512400",
+          "name": "有色金属ETF南方",
+          "qty": 2200,
+          "cost": 2.044
+        },
+        {
+          "code": "sz159985",
+          "name": "豆粕ETF华夏",
+          "qty": 2200,
+          "cost": 2.069
+        }
+      ],
+      "previousCash": {
+        "rmb": 30992.4
+      }
     }
   },
   "externalAssets": [
@@ -412,26 +473,64 @@
       "source": "用户手工提供",
       "liquidity": "灵活备用资金，可较快转回银行卡；非活期，具体赎回规则待确认",
       "reconciliation": "confirmed"
+    },
+    {
+      "id": "licaitong-003376-20261217",
+      "name": "广发国开债赎回在途（预计转入活期+）",
+      "category": "cashManagement",
+      "currency": "CNY",
+      "balance": 51348.98,
+      "asOf": "2026-12-17",
+      "source": "用户确认已转出。按理财通截图暂记赎回 36,449 份，按12月16日净值 1.4102 估算，已扣预计手续费 51.40 元，待12月17日净值和到账金额确认",
+      "liquidity": "预计12月18日24时前到账，在途不可用",
+      "reconciliation": "pending",
+      "redemption": {
+        "code": "003376",
+        "requestedShares": 36449,
+        "navDate": "2026-12-17",
+        "referenceNAV": 1.4102,
+        "referenceDate": "2026-12-16",
+        "estimatedGrossCNY": 51400.38,
+        "estimatedFeeCNY": 51.4,
+        "estimatedCostCNY": 50000.74,
+        "destination": "理财通活期+",
+        "expectedBy": "2026-12-18T24:00:00+08:00",
+        "previousHolding": {
+          "name": "广发中债7-10年国开债指数A",
+          "valueCNY": 102799.24,
+          "holdingPnlCNY": 2799.24,
+          "reportedDayPnlCNY": -269.71
+        }
+      }
     }
   ],
   "bondReserve": {
     "name": "稳健投资·独立债基",
-    "asOf": "2026-10-10",
-    "source": "腾讯理财通截图，按持有金额手工估值；代码、份额及净值日期未提供",
-    "note": "历史上由微众转入，独立于当前微众130680元及全天候债基；不重复扣减微众。债基有净值波动，不是活期现金。",
+    "asOf": "2026-12-17",
+    "source": "12月16日截图余额扣除广发赎回申请对应估值，按比例暂估剩余成本。预计净回款单列在途，未确认已实现收益",
+    "note": "其余两只债基归入全天候。活期+沿用10月核实的0.04元。截图总额与四只债基差671.44元，未核实部分不新增入账。",
     "holdings": [
       {
         "name": "易方达中债3-5年国开行债券指数A",
-        "valueCNY": 151253.07,
-        "holdingPnlCNY": 1037.11
+        "valueCNY": 151907.78,
+        "holdingPnlCNY": 2355.31,
+        "reportedDayPnlCNY": -14.87
       },
       {
         "name": "广发中债7-10年国开债指数A",
-        "valueCNY": 101108.03,
-        "holdingPnlCNY": 1108.03
+        "valueCNY": 51398.86,
+        "holdingPnlCNY": 1399.6,
+        "code": "003376"
       }
     ],
-    "cashManagementResidualCNY": 0.04
+    "cashManagementResidualCNY": 0.04,
+    "accountSnapshot": {
+      "asOf": "2026-12-16",
+      "totalCNY": 295996.55,
+      "cumulativePnlCNY": 3325.19,
+      "dayPnlCNY": -341.4,
+      "nonBondDifferenceCNY": 671.44
+    }
   },
   "cashManagement": {
     "asOf": "2026-12-14",
@@ -478,7 +577,7 @@
         "account": "futu",
         "name": "泰康开泰美元货币基金",
         "currency": "USD",
-        "amount": 0.0,
+        "amount": 0,
         "kind": "moneyMarketFund",
         "cumulativeIncome": 58.59
       },
