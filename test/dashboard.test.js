@@ -64,40 +64,65 @@ test('initial current portfolio table uses configured holdings, not the last his
     assert.match(template, /if\(mainSnap\) renderMain\(calcMain\(mainSnap,true,true\)\);/);
 });
 
-test('range charts rebase profit and return on the selected start date', () => {
+function rangeDashboard() {
     const template = fs.readFileSync(path.join(ROOT, 'data/dashboard.template.html'), 'utf8');
-    const inlineScript = template.match(/<script>([\s\S]*?)<\/script>/)[1];
-    const body = inlineScript.replace(/try\{[\s\S]*$/, '');
+    const holdings = { cn: [{ code: 'sh600036', qty: 10, cost: 50 }], hk: [], us: [] };
+    const snapshots = [58, 62, 60, 66].map((price, i) => ({
+        date: ['2026-01-01', '2026-01-02', '2026-01-03', '2026-01-06'][i],
+        prices: { sh600036: price }, changePct: {}, realizedPnL_CNY: 20,
+        portfolioState: { holdings, cash: { rmb: 520, hkd: 0, usd: 0 } }
+    }));
+    const html = renderDashboard({
+        template,
+        config: {
+            holdings: { cn: [], hk: [], us: [] }, cash: { rmb: 2000, hkd: 0, usd: 0 },
+            allweather: { holdings: holdings.cn, funds: [], cash: { rmb: 500 } }
+        },
+        historyMain: { snapshots }, historyAW: { snapshots }, trades: { trades: [] }, researchPages: []
+    });
+    const inlineScript = html.match(/<script>([\s\S]*?)<\/script>/)[1];
+    const elements = {};
     const context = vm.createContext({
-        HISTORY_MAIN: { snapshots: [] }, HISTORY_AW: { snapshots: [] }, TRADES: { trades: [] },
-        CONFIG: { holdings: { cn: [], hk: [], us: [] }, cash: { rmb: 0, hkd: 0, usd: 0 } },
-        RESEARCH_PAGES: [], chartRangeState: {}, window: {}, document: { getElementById: () => null, querySelectorAll: () => [] },
+        window: {}, document: { getElementById: id => elements[id] ??= {}, querySelectorAll: () => [] },
         location: { hash: '' }, console
     });
-    new vm.Script(body).runInContext(context);
-    const values = [100, 140, 120, 180];
-    const snapshots = ['2026-01-01', '2026-01-02', '2026-01-03', '2026-01-04'].map(date => ({ date }));
-    context.chartRangeState.m = { min: snapshots[0].date, max: snapshots[3].date };
-    context.HISTORY_MAIN.snapshots = snapshots;
-    context.calcMain = snap => {
-        const value = values[snapshots.indexOf(snap)];
-        return { cumulativePnlCNY: value, totalValueCNY: 1000 + value };
-    };
+    vm.runInContext(inlineScript.slice(0, inlineScript.lastIndexOf('\ntry{')), context);
+    return { context, elements };
+}
+
+test('all-time charts use frozen holdings, cash and realized profit for each date', () => {
+    const { context, elements } = rangeDashboard();
+    const points = context.mainRangeResult().points;
+    assert.deepEqual(Array.from(points, p => p.pnl), [100, 140, 120, 180]);
+    for (const p of points) assert.equal(p.yield, p.pnl / (1000 + p.pnl) * 100);
+    context.drawPnLChart();
+    context.drawYieldChart();
+    assert.match(elements['m-rangeSummary'].innerHTML, /¥\+180.00.*\+15.25%/);
+    for (const id of ['m-pnlSvg', 'm-yieldSvg']) {
+        assert.match(elements[id].innerHTML, /<path/);
+        assert.doesNotMatch(elements[id].innerHTML, /NaN|Infinity|undefined|---/);
+    }
+    assert.deepEqual(Array.from(context.awRangeResult().points, p => p.pnl), [80, 120, 100, 160]);
+});
+
+test('range charts rebase profit and return on the selected start date', () => {
+    const { context } = rangeDashboard();
     context.yieldFilterMain = 3;
-    context.customStartMain = '';
-    context.customEndMain = '';
-    const recent = vm.runInContext('mainRangeResult()', context);
-    assert.deepEqual(recent.points.map(point => point.pnl), [0, -20, 40]);
-    assert.deepEqual(recent.points.map(point => point.yield), [0, -2, 4]);
+    const recent = context.mainRangeResult();
+    assert.deepEqual(Array.from(recent.points, p => p.pnl), [0, -20, 40]);
+    assert.deepEqual(Array.from(recent.points, p => p.yield), [0, -2, 4]);
     assert.equal(recent.start, '2026-01-02');
+    assert.equal(recent.end, '2026-01-06');
     context.yieldFilterMain = -1;
     context.customStartMain = '2026-01-02';
     context.customEndMain = '2026-01-03';
-    const custom = vm.runInContext('mainRangeResult()', context);
-    assert.deepEqual(custom.points.map(point => point.pnl), [0, -20]);
+    const custom = context.mainRangeResult();
+    assert.deepEqual(Array.from(custom.points, p => p.pnl), [0, -20]);
     assert.equal(custom.end, '2026-01-03');
+    context.yieldFilterAW = 3;
+    assert.deepEqual(Array.from(context.awRangeResult().points, p => p.yield), [0, -2, 4]);
     context.yieldFilterMain = 0;
     context.customStartMain = '';
     context.customEndMain = '';
-    assert.deepEqual(vm.runInContext('mainRangeResult().points.map(function(p){return p.pnl})', context), values);
+    assert.deepEqual(Array.from(context.mainRangeResult().points, p => p.pnl), [100, 140, 120, 180]);
 });

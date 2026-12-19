@@ -968,12 +968,6 @@ var yieldFilterMain=0,yieldFilterAW=0;
 var customStartMain='',customEndMain='',customStartAW='',customEndAW='';
 var chartRangeState={};
 
-function addDaysISO(date,days){
-    var d=new Date(date+'T00:00:00Z');
-    d.setUTCDate(d.getUTCDate()+days);
-    return d.toISOString().slice(0,10);
-}
-
 function setupRangeFilters(){
     [['m',function(v){yieldFilterMain=v},function(){return customStartMain},function(v){customStartMain=v},function(){return customEndMain},function(v){customEndMain=v},function(){drawPnLChart();drawYieldChart()}],
      ['aw',function(v){yieldFilterAW=v},function(){return customStartAW},function(v){customStartAW=v},function(){return customEndAW},function(v){customEndAW=v},function(){drawAWPnLChart();drawAWYieldChart()}]]
@@ -1022,7 +1016,7 @@ function mainRangeResult(){
 function awRangeResult(){
     return rangeResult('aw',HISTORY_AW.snapshots,yieldFilterAW,customStartAW,customEndAW,function(s){
         var p=calcAW(s);
-        return {cumulativePnlCNY:p.totalPnlCNY,totalValueCNY:p.totalValueCNY,totalPnlPctCNY:p.totalPnlPctCNY};
+        return {cumulativePnLCNY:p.totalPnlCNY,totalValueCNY:p.totalValueCNY,totalPnlPctCNY:p.totalPnlPctCNY};
     });
 }
 
@@ -1035,21 +1029,22 @@ function rangeResult(prefix,snaps,days,customStart,customEnd,calc){
     var selected=all,startDate=minDate,endDate=maxDate;
     if(!full&&days>0){
         selected=all.slice(-days);
-        if(selected.length){endDate=selected[selected.length-1].date;startDate=addDaysISO(endDate,1-days);}
     }else if(customStart||customEnd){
         startDate=customStart||minDate;endDate=customEnd||maxDate;
         if(endDate<startDate){var tmp=startDate;startDate=endDate;endDate=tmp;}
         selected=all.filter(function(x){return x.date>=startDate&&x.date<=endDate});
     }
     if(!selected.length)return null;
-    var portfolio=selected.map(calc);
-    var basePnl=portfolio[0].cumulativePnlCNY;
+    // 只传快照，避免 map 的索引和数组启用当前现金、当前持仓。
+    var portfolio=selected.map(function(s){return calc(s)});
+    var basePnl=portfolio[0].cumulativePnLCNY;
     var baseAsset=portfolio[0].totalValueCNY-basePnl;
     var points=portfolio.map(function(p,i){
-        var v=full?p.cumulativePnlCNY:p.cumulativePnlCNY-basePnl;
-        return {date:selected[i].date,pnl:v,yield:baseAsset>0?v/baseAsset*100:0};
+        var v=full?p.cumulativePnLCNY:p.cumulativePnLCNY-basePnl;
+        var pct=full&&prefix==='m'?p.cumulativePnlPctCNY:(baseAsset>0?v/baseAsset*100:0);
+        return {date:selected[i].date,pnl:v,yield:pct};
     });
-    return {prefix:prefix,full:full,snaps:selected,points:points,start:startDate,end:endDate,pointCount:selected.length};
+    return {prefix:prefix,full:full,snaps:selected,points:points,start:selected[0].date,end:selected[selected.length-1].date,pointCount:selected.length};
 }
 
 function rangeDisplay(r,prefix){
