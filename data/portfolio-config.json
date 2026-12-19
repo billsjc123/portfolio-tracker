@@ -1,6 +1,6 @@
 {
   "name": "Bill 持仓组合",
-  "lastUpdated": "2026-12-16T16:15:13.603Z",
+  "lastUpdated": "2026-12-19T01:50:00.652Z",
   "holdings": {
     "cn": [
       {
@@ -63,10 +63,10 @@
       {
         "code": "usGOOG",
         "name": "谷歌-C",
-        "qty": 20,
-        "cost": 159.75075,
-        "costAsOf": "2026-12-10",
-        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "qty": 24,
+        "cost": 178.735625,
+        "costAsOf": "2026-12-17",
+        "costSource": "按12月10日两家券商持仓成本和12月17日富途成交价加权，未计本笔手续费。",
         "accountPositions": [
           {
             "account": "longbridge",
@@ -75,8 +75,8 @@
           },
           {
             "account": "futu",
-            "qty": 3,
-            "cost": 282.41
+            "qty": 7,
+            "cost": 277.41
           }
         ]
       },
@@ -99,10 +99,10 @@
       {
         "code": "usMSFT",
         "name": "微软",
-        "qty": 18,
-        "cost": 395.0825,
-        "costAsOf": "2026-12-10",
-        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "qty": 21,
+        "cost": 402.83642857,
+        "costAsOf": "2026-12-18",
+        "costSource": "按原账户成本及12月18日富途订单价加权，待核对实际成交均价与费用。",
         "accountPositions": [
           {
             "account": "longbridge",
@@ -111,8 +111,8 @@
           },
           {
             "account": "futu",
-            "qty": 3,
-            "cost": 370.47
+            "qty": 6,
+            "cost": 409.915
           }
         ]
       },
@@ -139,22 +139,18 @@
       {
         "code": "usINTU",
         "name": "财捷",
-        "qty": 17,
-        "cost": 358.42152941,
-        "costAsOf": "2026-12-10",
-        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "qty": 14,
+        "cost": 378.134,
+        "costAsOf": "2026-12-18",
+        "costSource": "富途卖出3股，剩余14股沿用长桥持仓成本。",
         "accountPositions": [
           {
             "account": "longbridge",
             "qty": 14,
             "cost": 378.134
-          },
-          {
-            "account": "futu",
-            "qty": 3,
-            "cost": 266.43
           }
-        ]
+        ],
+        "account": "longbridge"
       },
       {
         "code": "usISRG",
@@ -175,22 +171,18 @@
       {
         "code": "usMETA",
         "name": "Meta",
-        "qty": 8,
-        "cost": 577.864,
-        "costAsOf": "2026-12-10",
-        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "qty": 4,
+        "cost": 546.975,
+        "costAsOf": "2026-12-18",
+        "costSource": "长桥卖出剩余2股，富途4股沿用原持仓成本。",
         "accountPositions": [
-          {
-            "account": "longbridge",
-            "qty": 4,
-            "cost": 608.753
-          },
           {
             "account": "futu",
             "qty": 4,
             "cost": 546.975
           }
-        ]
+        ],
+        "account": "futu"
       },
       {
         "code": "usNFLX",
@@ -212,15 +204,15 @@
         "code": "usTSM",
         "name": "台积电",
         "account": "futu",
-        "qty": 10,
-        "cost": 364.542,
-        "costAsOf": "2026-12-10",
-        "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+        "qty": 12,
+        "cost": 363.26833333,
+        "costAsOf": "2026-12-18",
+        "costSource": "按原账户成本及12月18日富途订单价加权，待核对实际成交均价与费用。",
         "accountPositions": [
           {
             "account": "futu",
-            "qty": 10,
-            "cost": 364.542
+            "qty": 12,
+            "cost": 363.26833333
           }
         ]
       }
@@ -533,16 +525,16 @@
     }
   },
   "cashManagement": {
-    "asOf": "2026-12-14",
-    "usdAsOf": "2026-12-10",
-    "usd": "富途美元货基352.99＋长桥美元资金暂估1607.95（含SOFI待交收回款1538.40，费用待核对）",
-    "hkd": "富途港元货基38556.76＋长桥港元资金19287.30",
+    "asOf": "2026-12-19",
+    "usdAsOf": "2026-12-19",
+    "usd": "富途美元净额暂估 -1,403.81（换汇及交收待核对）＋长桥美元资金暂估 4,443.33（含两笔Meta回款）",
+    "hkd": "富途港元现金31,856.58＋长桥港元资金19,287.30",
     "rmb": "境内券商：沪市1天期逆回购本金135000元（12月11日到期）＋可用资金616.59元；逆回购非即时可提现现金，显示收益13.19元尚未另计",
     "futuUninvestedCash": 0,
     "longbridgeCash": 19287.3,
     "policy": "新增交易集中于富途；长桥只卖不买；券商资金非紧急一般不出金",
-    "source": "用户2026-12-10 23:56长桥现金页、富途基金页及23:59境内券商持仓与资金截图；所有余额按快照替换旧值。富途截图仅显示货基，未另估证券现金。",
-    "reconciliationNote": "外币与境内资金均按2026-12-10截图校准，账户明细只汇总一次。逆回购135000元已包含在人民币135616.59元中，不另加；收益13.19元尚未计入。长桥余额通19716.68不额外叠加，美元在途股息14.70已含于69.55。旧腾讯及美团回款已由各账户余额快照覆盖，不再额外计入；这不确认各笔费用或转账路径。历史入金、换汇流水仍不完整，本次余额校准不作投资收益。 北京时间12月11日（美东12月10日）长桥清仓SOFI120股×12.82美元，回款1538.40美元在长桥美元资金中仅计一次，不再单列额外回款资产；费用及交收净额待核对。",
+    "source": "富途按2026-12-17 23:40证券账户现金截图校准。长桥及境内资金沿用12月10日截图和已记录的后续交易",
+    "reconciliationNote": "长桥与境内资金按2026-12-10截图校准，账户明细只汇总一次。逆回购135000元已包含在人民币135616.59元中，不另加；收益13.19元尚未计入。长桥余额通19716.68不额外叠加，美元在途股息14.70已含于69.55。旧腾讯及美团回款已由各账户余额快照覆盖，不再额外计入；这不确认各笔费用或转账路径。历史入金、换汇流水仍不完整，本次余额校准不作投资收益。 北京时间12月11日（美东12月10日）长桥清仓SOFI120股×12.82美元，回款1538.40美元在长桥美元资金中仅计一次，不再单列额外回款资产；费用及交收净额待核对。 12月17日富途两币种现金已覆盖此前买入网飞后的估算余额及后续入金。用户提到的35,000港元不另加，未根据余额倒推入金净额。 北京时间12月18日富途买入谷歌，暂扣1,094.64美元。较截图美元现金少177.91美元，换汇、手续费及交收待核对。长桥卖出Meta 2股，1,410美元仅计入长桥。 美东12月18日，富途买入微软、台积电并卖出财捷，按订单价净支出1,225.90美元。长桥卖出剩余2股Meta，增加1,425.38美元。未跨券商调拨，未另扣港币。",
     "usdReconciliation": {
       "status": "estimated_after_trade",
       "asOf": "2026-12-10",
@@ -558,28 +550,46 @@
         64
       ],
       "note": "已按截图当前资金余额对账；相关历史成交不再次扣减。缺失历史入金及换汇流水仍未补齐，本次余额差额不记为投资收益，也不臆造入金。 北京时间12月11日按用户确认SOFI清仓补记1538.40美元待交收成交额，未扣未知费用；余额快照基准保留，暂估资金不等于已交收可提现资金。",
-      "updatedAt": "2026-12-10T16:34:19.905Z",
-      "afterTradeAggregateUSD": 1960.94,
-      "afterTradeId": 65
+      "updatedAt": "2026-12-19T01:50:00.652Z",
+      "afterTradeAggregateUSD": 3039.52,
+      "afterTradeId": 72
     },
-    "hkdAsOf": "2026-12-10",
-    "longbridgeCashUSD": 1607.95,
+    "hkdAsOf": "2026-12-17",
+    "longbridgeCashUSD": 4443.33,
     "accountBalances": [
       {
         "account": "futu",
-        "name": "高腾微财货币基金",
+        "name": "富途港元现金",
         "currency": "HKD",
-        "amount": 7251.76,
-        "kind": "moneyMarketFund",
-        "cumulativeIncome": 78.46
+        "amount": 31856.58,
+        "kind": "cash",
+        "asOf": "2026-12-17",
+        "previousEstimate": {
+          "name": "高腾微财货币基金",
+          "amount": 7251.76,
+          "kind": "moneyMarketFund",
+          "cumulativeIncome": 78.46,
+          "asOf": "2026-12-14"
+        },
+        "withdrawableAmount": 31856.58,
+        "cashBuyingPower": 31856.58
       },
       {
         "account": "futu",
-        "name": "泰康开泰美元货币基金",
+        "name": "富途美元净额（交收待核对）",
         "currency": "USD",
-        "amount": 0,
-        "kind": "moneyMarketFund",
-        "cumulativeIncome": 58.59
+        "amount": -1403.81,
+        "kind": "cash",
+        "asOf": "2026-12-19",
+        "previousEstimate": {
+          "name": "泰康开泰美元货币基金",
+          "amount": 0,
+          "kind": "moneyMarketFund",
+          "cumulativeIncome": 58.59,
+          "asOf": "2026-12-14"
+        },
+        "settlementStatus": "estimated_after_trade",
+        "note": "12月17日截图916.73美元扣除GOOG 1,094.64美元，再扣12月18日三笔净支出1,225.90美元。实际换汇、手续费及交收待核对，负数仅为账面差额。"
       },
       {
         "account": "longbridge",
@@ -592,15 +602,15 @@
         "account": "longbridge",
         "name": "长桥美元资金（含在途股息）",
         "currency": "USD",
-        "amount": 1607.95,
+        "amount": 4443.33,
         "availableAmount": 54.85,
         "dividendsInTransit": 14.7,
         "kind": "cashManagement",
         "balanceSnapshotAmount": 69.55,
-        "unsettledSaleProceeds": 1538.4,
+        "unsettledSaleProceeds": 4373.78,
         "settlementStatus": "estimated_after_trade",
-        "asOf": "2026-12-11",
-        "note": "现金截图69.55美元基础上增加SOFI卖出成交额1538.40美元；待交收且未扣未知费用，availableAmount仍为上次截图值，不代表当前可提现金额。"
+        "asOf": "2026-12-19",
+        "note": "原截图69.55美元加SOFI卖出1,538.40美元及Meta两笔卖出1,410和1,425.38美元。交收净额待核对，可用余额为原截图值。"
       },
       {
         "account": "main-cn",
@@ -693,11 +703,19 @@
       "hkdDeductedEstimate": 31305,
       "fxUsedUSDHKD": 7.8284,
       "note": "用户2026-12-15确认资金来自富途美元和港元现金（货基）；美元货基352.99美元全部用于买入，其余按12月10日汇率估算由港元补足；实际换汇价和费用未提供，扣减的港元金额为估算。"
+    },
+    "futuCashSnapshot": {
+      "asOf": "2026-12-17T23:40:00+08:00",
+      "cashEquivalentHKD": 39038.47,
+      "note": "现金总值折港元仅用于核对，按分币种余额计入。最大购买力、可提额度及货基不另加。",
+      "cashUSD": 916.73,
+      "withdrawableUSD": 916.72,
+      "cashBuyingPowerUSD": 916.72
     }
   },
   "cash": {
-    "usd": 1607.95,
-    "hkd": 26539.06,
+    "usd": 3039.52,
+    "hkd": 51143.88,
     "rmb": 135616.59
   },
   "pendingSettlements": [],
@@ -748,13 +766,14 @@
       }
     ],
     "latestConfirmedTrade": {
-      "id": 65,
-      "code": "usSOFI",
+      "id": 72,
+      "code": "usMETA",
       "action": "sell",
-      "qty": 120,
-      "date": "2026-12-10",
-      "dateAsiaShanghai": "2026-12-11",
-      "reason": "超过25%的最大亏损上限，准备筹集现金投入优质低估资产"
+      "qty": 2,
+      "date": "2026-12-18",
+      "account": "longbridge",
+      "price": 712.69,
+      "reason": "分批止盈"
     }
   },
   "domesticHoldingsReconciliation": {
