@@ -2465,3 +2465,33 @@ To github.com:billsjc123/portfolio-tracker.git
 From github.com:billsjc123/portfolio-tracker
    5fd861c..f38530b  main       -> origin/main
 Updating 5fd861c..f38530b
+[2026-12-22 19:25:12] === 开始更新 portfolio ===
+[2026-12-22 19:25:12] git pull 拉取最新配置...
+From github.com:billsjc123/portfolio-tracker
+   850d13a..e184992  main       -> origin/main
+Updating 850d13a..e184992
+[2026-12-22 19:25:12]   ✅ pull 成功
+[2026-12-22 19:25:12] 跑 update-portfolio.js...
+==== Portfolio Update ====
+时间: 2026-12-22 星期二
+[main] 抓取 15 只持仓及 7 只观察标的行情...
+[main] 成功 22/22 (持仓及观察池，含 ETF 复权)
+[main] 写入快照 2026-12-22 (历史 137 条)
+[aw] 抓取 7 只 ETF...
+[aw] 抓取 2 只基金净值...
+[aw]   009803  NAV=1.3339 (2026-12-22)
+[aw]   001512  NAV=1.4134 (2026-12-22)
+[aw] ETF 7/7, Fund 2/2
+[aw] 写入快照 2026-12-22 (历史 135 条)
+[render] 用模板渲染 dashboard.html...
+[render] ✅ /Users/bill/Projects/portfolio-tracker/docs/portfolio-dashboard.html (638.4 KB)
+[render] ✅ /Users/bill/Projects/portfolio-tracker/docs/index.html (Pages 根路径入口)
+==== Done ====
+[2026-12-22 19:25:12] ✅ update 成功
+[2026-12-22 19:25:12] 推送到 GitHub...
+[main 5b7e60c] chore: update portfolio 2026-12-22T11:25:18Z
+ 4 files changed, 16 insertions(+), 16 deletions(-)
+To github.com:billsjc123/portfolio-tracker.git
+   e184992..5b7e60c  main -> main
+[2026-12-22 19:25:12] ✅ push 成功，看板将自动更新
+[2026-12-22 19:25:12] === 完成 ===

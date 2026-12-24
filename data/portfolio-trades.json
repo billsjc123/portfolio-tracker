@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-24",
   "trades": [
     {
       "id": 11,
@@ -1067,6 +1067,27 @@
       "reason": "分批止盈",
       "source": "用户补充长桥以712.69美元卖出2股，按此前第二笔Meta止盈单和美东12月18日记录，费用待核对。",
       "priceSource": "user_reported_fill"
+    },
+    {
+      "id": 73,
+      "date": "2026-12-24",
+      "code": "usTSM",
+      "name": "台积电",
+      "action": "buy",
+      "price": 350.21,
+      "currency": "USD",
+      "qty": 12,
+      "settleCcy": "USD",
+      "settleAmount": 4202.52,
+      "settlementStatus": "estimated",
+      "cashImpact": true,
+      "cashReconciliationStatus": "estimated_after_trade",
+      "account": "futu",
+      "reason": "加仓台积电至主账户约8%",
+      "source": "用户确认以350.21美元买入12股；此前提供19,745港元用于换汇，参考汇率7.8633港元/美元，实际换汇、成交均价及费用待核对。",
+      "priceSource": "user_reported_fill",
+      "referenceFxHKDPerUSD": 7.8633,
+      "referenceHKDAmount": 19745
     }
   ],
   "cashFlows": [
