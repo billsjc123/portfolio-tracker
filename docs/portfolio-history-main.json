@@ -25292,7 +25292,7 @@
     },
     {
       "date": "2026-12-24",
-      "dataTime": "2026-12-24T06:53:12.245Z",
+      "dataTime": "2026-12-24T16:01:09.865Z",
       "rates": {
         "USD_CNY": 6.711443,
         "HKD_CNY": 0.856513
@@ -25501,78 +25501,78 @@
               "code": "usTSM",
               "name": "台积电",
               "account": "futu",
-              "qty": 12,
-              "cost": 363.26833333,
-              "costAsOf": "2026-12-18",
-              "costSource": "按原账户成本及12月18日富途订单价加权，待核对实际成交均价与费用。",
+              "qty": 24,
+              "cost": 356.739166665,
+              "costAsOf": "2026-12-24",
+              "costSource": "用户确认12月24日（美东）富途以350.21美元买入12股；按原12股加权成本及本次成交价重算，未含手续费。",
               "accountPositions": [
                 {
                   "account": "futu",
-                  "qty": 12,
-                  "cost": 363.26833333
+                  "qty": 24,
+                  "cost": 356.739166665
                 }
               ]
             }
           ]
         },
         "cash": {
-          "usd": 3039.52,
-          "hkd": 51143.88,
+          "usd": 1348.032263807817,
+          "hkd": 31398.879999999997,
           "rmb": 135616.59
         },
         "pendingSettlements": []
       },
       "realizedPnL_CNY": -29688.02,
       "prices": {
-        "sh518880": 7.474,
-        "sh600036": 43.66,
+        "sh518880": 7.471,
+        "sh600036": 43.8,
         "hk00883": 21.78,
         "hk03690": 71.35,
         "hk00506": 3.865,
         "hk06049": 26.5,
-        "usGOOG": 285.5,
-        "usAMZN": 273.24,
-        "usMSFT": 460.21,
-        "usNVDA": 140.81,
-        "usINTU": 279,
-        "usISRG": 436,
-        "usMETA": 730.22,
-        "usNFLX": 64.75,
-        "usTSM": 349.85,
-        "sz002027": 5.61,
+        "usGOOG": 288.15,
+        "usAMZN": 273.71,
+        "usMSFT": 463.72,
+        "usNVDA": 142.73,
+        "usINTU": 283.3,
+        "usISRG": 438.52,
+        "usMETA": 737.2,
+        "usNFLX": 65.41,
+        "usTSM": 350.07,
+        "sz002027": 5.6,
         "hk00700": 359,
-        "usGRAB": 2.68,
-        "usRKLB": 57.4,
-        "usSOFI": 13.31,
-        "usSPGI": 468.76,
-        "usUBER": 61.22
+        "usGRAB": 2.75,
+        "usRKLB": 56.56,
+        "usSOFI": 13.38,
+        "usSPGI": 466.87,
+        "usUBER": 61.37
       },
       "changePct": {
-        "sh518880": 1.34,
-        "sh600036": -0.59,
+        "sh518880": 1.3,
+        "sh600036": -0.27,
         "hk00883": -1.27,
         "hk03690": 0.56,
         "hk00506": -0.39,
         "hk06049": -0.15,
-        "usGOOG": -0.18,
-        "usAMZN": 0.15,
-        "usMSFT": 0.28,
-        "usNVDA": 4.36,
-        "usINTU": 0.35,
-        "usISRG": 0.99,
-        "usMETA": -0.25,
-        "usNFLX": 2.45,
-        "usTSM": 0.8,
-        "sz002027": -0.36,
+        "usGOOG": 0.93,
+        "usAMZN": 0.17,
+        "usMSFT": 0.76,
+        "usNVDA": 1.36,
+        "usINTU": 1.54,
+        "usISRG": 0.58,
+        "usMETA": 0.96,
+        "usNFLX": 1.01,
+        "usTSM": 0.06,
+        "sz002027": -0.53,
         "hk00700": -0.44,
-        "usGRAB": -1.11,
-        "usRKLB": 2.05,
-        "usSOFI": 2.5,
-        "usSPGI": 0.43,
-        "usUBER": 0.49
+        "usGRAB": 2.61,
+        "usRKLB": -1.46,
+        "usSOFI": 0.53,
+        "usSPGI": -0.4,
+        "usUBER": 0.25
       }
     }
   ],
-  "lastUpdated": "2026-12-24T06:53:12.251Z",
+  "lastUpdated": "2026-12-24T16:01:09.872Z",
   "schemaVersion": 2
 }
