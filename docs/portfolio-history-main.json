@@ -25289,8 +25289,290 @@
         "usSPGI": 0.91,
         "usUBER": 0.23
       }
+    },
+    {
+      "date": "2026-12-24",
+      "dataTime": "2026-12-24T06:53:12.245Z",
+      "rates": {
+        "USD_CNY": 6.711443,
+        "HKD_CNY": 0.856513
+      },
+      "portfolioState": {
+        "holdings": {
+          "cn": [
+            {
+              "code": "sh518880",
+              "name": "黄金ETF华安",
+              "qty": 5000,
+              "cost": 7.897,
+              "account": "main-cn",
+              "costAsOf": "2026-12-10",
+              "costSource": "用户2026-12-10 23:59境内券商持仓截图，采用券商显示精度；无新增成交"
+            },
+            {
+              "code": "sh600036",
+              "name": "招商银行",
+              "qty": 900,
+              "cost": 37.152,
+              "account": "main-cn",
+              "costAsOf": "2026-12-10",
+              "costSource": "用户2026-12-10 23:59境内券商持仓截图，采用券商显示精度；无新增成交"
+            }
+          ],
+          "hk": [
+            {
+              "code": "hk00883",
+              "name": "中国海洋石油",
+              "qty": 1000,
+              "cost": 15.848
+            },
+            {
+              "code": "hk03690",
+              "name": "美团-W",
+              "qty": 300,
+              "cost": 66.65,
+              "account": "futu"
+            },
+            {
+              "code": "hk00506",
+              "name": "中国食品",
+              "qty": 10000,
+              "cost": 3.287,
+              "costCNY": 2.827391121,
+              "account": "main-cn",
+              "costAsOf": "2026-12-10",
+              "costSource": "用户2026-12-10 23:59境内券商持仓截图，采用券商显示精度；无新增成交",
+              "costCNYReconciliationStatus": "pending_broker_statement"
+            },
+            {
+              "code": "hk06049",
+              "name": "保利物业",
+              "qty": 1200,
+              "cost": 27.78,
+              "costCNY": 23.892011377,
+              "account": "main-cn",
+              "costAsOf": "2026-12-10",
+              "costSource": "用户2026-12-10 23:59境内券商持仓截图，采用券商显示精度；无新增成交",
+              "costCNYReconciliationStatus": "pending_broker_statement"
+            }
+          ],
+          "us": [
+            {
+              "code": "usGOOG",
+              "name": "谷歌-C",
+              "qty": 24,
+              "cost": 178.735625,
+              "costAsOf": "2026-12-17",
+              "costSource": "按12月10日两家券商持仓成本和12月17日富途成交价加权，未计本笔手续费。",
+              "accountPositions": [
+                {
+                  "account": "longbridge",
+                  "qty": 17,
+                  "cost": 138.105
+                },
+                {
+                  "account": "futu",
+                  "qty": 7,
+                  "cost": 277.41
+                }
+              ]
+            },
+            {
+              "code": "usAMZN",
+              "name": "亚马逊",
+              "qty": 10,
+              "cost": 261,
+              "costAsOf": "2026-12-10",
+              "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+              "accountPositions": [
+                {
+                  "account": "futu",
+                  "qty": 10,
+                  "cost": 261
+                }
+              ],
+              "account": "futu"
+            },
+            {
+              "code": "usMSFT",
+              "name": "微软",
+              "qty": 21,
+              "cost": 402.83642857,
+              "costAsOf": "2026-12-18",
+              "costSource": "按原账户成本及12月18日富途订单价加权，待核对实际成交均价与费用。",
+              "accountPositions": [
+                {
+                  "account": "longbridge",
+                  "qty": 15,
+                  "cost": 400.005
+                },
+                {
+                  "account": "futu",
+                  "qty": 6,
+                  "cost": 409.915
+                }
+              ]
+            },
+            {
+              "code": "usNVDA",
+              "name": "英伟达",
+              "qty": 44,
+              "cost": 155.86343182,
+              "costAsOf": "2026-12-10",
+              "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+              "accountPositions": [
+                {
+                  "account": "longbridge",
+                  "qty": 19,
+                  "cost": 159.289
+                },
+                {
+                  "account": "futu",
+                  "qty": 25,
+                  "cost": 153.26
+                }
+              ]
+            },
+            {
+              "code": "usINTU",
+              "name": "财捷",
+              "qty": 14,
+              "cost": 378.134,
+              "costAsOf": "2026-12-18",
+              "costSource": "富途卖出3股，剩余14股沿用长桥持仓成本。",
+              "accountPositions": [
+                {
+                  "account": "longbridge",
+                  "qty": 14,
+                  "cost": 378.134
+                }
+              ],
+              "account": "longbridge"
+            },
+            {
+              "code": "usISRG",
+              "name": "直觉外科",
+              "qty": 8,
+              "cost": 354,
+              "costAsOf": "2026-12-10",
+              "costSource": "用户提供的长桥及富途当前美股持仓截图，按账户显示成本加权；不反推手续费或历史交易",
+              "accountPositions": [
+                {
+                  "account": "futu",
+                  "qty": 8,
+                  "cost": 354
+                }
+              ],
+              "account": "futu"
+            },
+            {
+              "code": "usMETA",
+              "name": "Meta",
+              "qty": 4,
+              "cost": 546.975,
+              "costAsOf": "2026-12-18",
+              "costSource": "长桥卖出剩余2股，富途4股沿用原持仓成本。",
+              "accountPositions": [
+                {
+                  "account": "futu",
+                  "qty": 4,
+                  "cost": 546.975
+                }
+              ],
+              "account": "futu"
+            },
+            {
+              "code": "usNFLX",
+              "name": "奈飞",
+              "qty": 100,
+              "cost": 64.783,
+              "costAsOf": "2026-12-14",
+              "costSource": "用户确认2026-12-11(美东)富途加仓70股@62.17；原30股成本70.88沿用12月10日截图；成本为加权值，未含手续费",
+              "accountPositions": [
+                {
+                  "account": "futu",
+                  "qty": 100,
+                  "cost": 64.783
+                }
+              ],
+              "account": "futu"
+            },
+            {
+              "code": "usTSM",
+              "name": "台积电",
+              "account": "futu",
+              "qty": 12,
+              "cost": 363.26833333,
+              "costAsOf": "2026-12-18",
+              "costSource": "按原账户成本及12月18日富途订单价加权，待核对实际成交均价与费用。",
+              "accountPositions": [
+                {
+                  "account": "futu",
+                  "qty": 12,
+                  "cost": 363.26833333
+                }
+              ]
+            }
+          ]
+        },
+        "cash": {
+          "usd": 3039.52,
+          "hkd": 51143.88,
+          "rmb": 135616.59
+        },
+        "pendingSettlements": []
+      },
+      "realizedPnL_CNY": -29688.02,
+      "prices": {
+        "sh518880": 7.474,
+        "sh600036": 43.66,
+        "hk00883": 21.78,
+        "hk03690": 71.35,
+        "hk00506": 3.865,
+        "hk06049": 26.5,
+        "usGOOG": 285.5,
+        "usAMZN": 273.24,
+        "usMSFT": 460.21,
+        "usNVDA": 140.81,
+        "usINTU": 279,
+        "usISRG": 436,
+        "usMETA": 730.22,
+        "usNFLX": 64.75,
+        "usTSM": 349.85,
+        "sz002027": 5.61,
+        "hk00700": 359,
+        "usGRAB": 2.68,
+        "usRKLB": 57.4,
+        "usSOFI": 13.31,
+        "usSPGI": 468.76,
+        "usUBER": 61.22
+      },
+      "changePct": {
+        "sh518880": 1.34,
+        "sh600036": -0.59,
+        "hk00883": -1.27,
+        "hk03690": 0.56,
+        "hk00506": -0.39,
+        "hk06049": -0.15,
+        "usGOOG": -0.18,
+        "usAMZN": 0.15,
+        "usMSFT": 0.28,
+        "usNVDA": 4.36,
+        "usINTU": 0.35,
+        "usISRG": 0.99,
+        "usMETA": -0.25,
+        "usNFLX": 2.45,
+        "usTSM": 0.8,
+        "sz002027": -0.36,
+        "hk00700": -0.44,
+        "usGRAB": -1.11,
+        "usRKLB": 2.05,
+        "usSOFI": 2.5,
+        "usSPGI": 0.43,
+        "usUBER": 0.49
+      }
     }
   ],
-  "lastUpdated": "2026-12-23T16:10:16.958Z",
+  "lastUpdated": "2026-12-24T06:53:12.251Z",
   "schemaVersion": 2
 }
