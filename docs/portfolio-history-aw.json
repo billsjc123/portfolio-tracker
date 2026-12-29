@@ -5662,7 +5662,66 @@
         "009803": 1.3356,
         "001512": 1.4137
       }
+    },
+    {
+      "date": "2026-12-29",
+      "dataTime": "2026-12-29T07:47:57.808Z",
+      "rates": {
+        "USD_CNY": 6.691605,
+        "HKD_CNY": 0.853703
+      },
+      "awRealizedPnL_CNY": 0,
+      "portfolioState": {
+        "funds": [
+          {
+            "code": "009803",
+            "name": "易方达中债7-10国开债C",
+            "shares": 23106.6,
+            "cost": 1.297901,
+            "costBasisCNY": 29990.07,
+            "reportedValueCNY": 30842.69,
+            "reportedNAV": 1.3348,
+            "navAsOf": "2026-12-16",
+            "sharesEstimated": true,
+            "reportedDayPnlCNY": -55.45
+          },
+          {
+            "code": "001512",
+            "name": "易方达中债3-5年国债",
+            "shares": 6910.36,
+            "cost": 1.389219,
+            "costBasisCNY": 9600,
+            "reportedValueCNY": 9775.4,
+            "reportedNAV": 1.4146,
+            "navAsOf": "2026-12-16",
+            "sharesEstimated": true,
+            "reportedDayPnlCNY": -1.37
+          }
+        ]
+      },
+      "prices": {
+        "sz159632": 2.463,
+        "sh513650": 1.944,
+        "sh512890": 1.259,
+        "sh518880": 7.386,
+        "sz159981": 1.876,
+        "sh512400": 1.279,
+        "sz159985": 2.151
+      },
+      "changePct": {
+        "sz159632": 0.78,
+        "sh513650": 0.05,
+        "sh512890": 0.4,
+        "sh518880": 0.19,
+        "sz159981": 0,
+        "sh512400": -0.08,
+        "sz159985": -0.42
+      },
+      "funds": {
+        "009803": 0,
+        "001512": 1.4137
+      }
     }
   ],
-  "lastUpdated": "2026-12-28T19:38:23.854Z"
+  "lastUpdated": "2026-12-29T07:47:57.808Z"
 }
