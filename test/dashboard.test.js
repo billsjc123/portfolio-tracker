@@ -90,6 +90,17 @@ function rangeDashboard() {
     return { context, elements };
 }
 
+test('research navigation targets the rendered sections even after subheadings', () => {
+    const { context } = rangeDashboard();
+    const markdown = '# Title\n## First\n### Detail\n### Example\n## Second\n### Detail\n## Third';
+    const article = context.renderOnePageMarkdown(markdown);
+    const headings = context.researchHeadings(markdown);
+    assert.equal(headings.length, 3);
+    for (const { title, id } of headings) {
+        assert.ok(article.includes(`<h2 id="${id}">${title}</h2>`), title);
+    }
+});
+
 test('all-time charts use frozen holdings, cash and realized profit for each date', () => {
     const { context, elements } = rangeDashboard();
     const points = context.mainRangeResult().points;
