@@ -26391,7 +26391,12 @@
         "usRKLB": 54.21,
         "usSOFI": 13.15,
         "usSPGI": 470.6,
-        "usUBER": 60.86
+        "usUBER": 60.86,
+        "usBKNG": 151.58,
+        "usDASH": 175.22,
+        "usDUOL": 172.68,
+        "usEAT": 216.7,
+        "usMELI": 1515.59
       },
       "changePct": {
         "sh518880": 0.19,
@@ -26415,7 +26420,12 @@
         "usRKLB": -3.96,
         "usSOFI": -1.57,
         "usSPGI": 0.1,
-        "usUBER": -1.31
+        "usUBER": -1.31,
+        "usBKNG": -0.93,
+        "usDASH": -1.2,
+        "usDUOL": 2.18,
+        "usEAT": -1.37,
+        "usMELI": -0.93
       }
     }
   ],
