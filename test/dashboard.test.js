@@ -90,6 +90,16 @@ function rangeDashboard() {
     return { context, elements };
 }
 
+test('research tables scroll independently from surrounding text and keep every column', () => {
+    const { context } = rangeDashboard();
+    const row = Array.from({ length: 12 }, (_, i) => 'Q' + i);
+    const table = [row, row.map(() => '---'), row].map(cells => '|' + cells.join('|') + '|').join('\n');
+    const article = context.renderOnePageMarkdown('上文\n' + table + '\n下文');
+    assert.match(article, /^<p>上文<\/p><div class="research-table-scroll" [^>]*tabindex="0"><table>/);
+    assert.equal((article.match(/<td>/g) || []).length, row.length);
+    assert.ok(article.endsWith('<td>Q11</td></tr></tbody></table></div><p>下文</p>'));
+});
+
 test('research navigation targets the rendered sections even after subheadings', () => {
     const { context } = rangeDashboard();
     const markdown = '# Title\n## First\n### Detail\n### Example\n## Second\n### Detail\n## Third';
